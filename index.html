@@ -1,60 +1,565 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Elimu360 - From Kenya to Africa</title>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3d2e"><meta name="description" content="Elimu360 school fees, accounts and finance. Works offline."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Elimu360"><meta name="application-name" content="Elimu360">
+<title>Elimu360 - Accounts & Finance</title>
+<style>*{box-sizing:border-box;font-family:Arial}body{margin:0;background:#f4f6f8}header{background:var(--theme,#0b3d2e);color:#fff;padding:14px;text-align:center}header h1{margin:0;font-size:20px}header p{margin:4px 0;font-size:12px}header button{padding:8px 10px;border-radius:20px;border:1px solid #fff;background:transparent;color:#fff;margin:2px}header button.on{background:#fff;color:#111;font-weight:bold}header select{width:auto;padding:8px;border-radius:20px;font-weight:bold}nav{display:flex;gap:6px;padding:10px;overflow:auto;background:#fff;position:sticky;top:0}nav button{white-space:nowrap;padding:9px 12px;border:1px solid var(--theme,#0b3d2e);border-radius:20px;background:#fff}nav button.active{background:var(--theme,#0b3d2e);color:#fff}.wrap{padding:12px;max-width:900px;margin:auto}.card{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px}label{font-size:13px;display:block;margin-top:8px}input,select{width:100%;padding:10px;margin-top:4px;border:1px solid #ddd;border-radius:8px}.btn{background:var(--theme,#0b3d2e);color:#fff;border:0;padding:11px;border-radius:8px;width:100%;margin-top:10px}.btn2{background:#f59e0b;color:#111}.row{display:flex;gap:8px}.row>*{flex:1}table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #eee;padding:8px;text-align:left}th{background:#f0f7f4}.red{color:red}.green{color:green}.swatch{height:44px;border-radius:8px;border:2px solid #fff}footer{text-align:center;font-size:11px;padding:14px;color:#666}#toast{position:fixed;left:16px;right:16px;bottom:18px;background:#111;color:#fff;padding:13px;border-radius:10px;text-align:center;display:none;z-index:99}#pinBox{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:98;padding:18px}#pinCard{background:#fff;border-radius:14px;padding:18px;width:100%;max-width:340px;text-align:center}#modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:97;padding:18px}#modalCard{background:#fff;border-radius:14px;padding:18px;width:100%;max-width:560px;max-height:90vh;overflow:auto}#modalCard h3{margin-top:0}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px}.stat{background:#fff;border-radius:12px;padding:12px;border-left:5px solid var(--theme,#0b3d2e)}.stat small{display:block;color:#666;font-size:12px;margin-bottom:4px}.stat b{font-size:18px}.mini{padding:6px 10px;border-radius:6px;border:1px solid var(--theme,#0b3d2e);background:#fff;cursor:pointer;margin:1px}.mini.pay{background:var(--theme,#0b3d2e);color:#fff}.mini.del{border-color:#b91c1c;color:#b91c1c}.scroll{overflow-x:auto}td a{color:var(--theme,#0b3d2e)}.muted{color:#666;font-size:12px}.card{overflow-x:auto}.fs{border:0;padding:0;margin:0;min-width:0}button:disabled,input:disabled,select:disabled{opacity:.55;cursor:not-allowed}table.wide{min-width:640px}.nw{white-space:nowrap}#schoolLogo{display:none;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--theme,#0b3d2e);font-weight:bold;font-size:16px;align-items:center;justify-content:center;margin:0 auto 6px}#trialBar{display:none;background:#fef3c7;color:#78350f;padding:9px 12px;text-align:center;font-size:13px}#trialBar.over{background:#fee2e2;color:#991b1b}#trialBar button{padding:5px 10px;border-radius:14px;border:1px solid currentColor;background:#fff;color:inherit;margin-left:6px}.fab{position:fixed;bottom:16px;z-index:96;border:0;background:var(--theme,#0b3d2e);color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.3);cursor:pointer}#helpBtn{right:10px;width:38px;height:38px;border-radius:50%;font-size:18px;font-weight:bold;opacity:.88}#vcBtn{left:10px;padding:8px 10px;border-radius:24px;font-size:12px;opacity:.88}body{padding-bottom:140px}.chip{display:inline-block;padding:6px 10px;border-radius:16px;border:1px solid var(--theme,#0b3d2e);background:#fff;margin:3px 3px 0 0;cursor:pointer}.guide li{margin-bottom:6px}@media print{.fab,#trialBar,nav{display:none!important}}@media(max-width:640px){table.stack{min-width:0}table.stack tr:first-child{display:none}table.stack tr{display:block;border:1px solid #e5e7eb;border-radius:8px;margin-bottom:8px}table.stack td{display:flex;justify-content:space-between;gap:12px;border:0;border-bottom:1px solid #f3f4f6;white-space:normal;text-align:right}table.stack td:last-child{border-bottom:0}table.stack td:before{content:attr(data-l);font-weight:bold;text-align:left;color:#444;flex:0 0 auto}}@media print{header,nav,footer,button,input,select,.fab,#trialBar{display:none!important}body{background:#fff}.wrap{padding:0}table{font-size:11px;width:100%}}</style></head>
+<body><header><div id="schoolLogo"></div><h1 id="schoolTitle">Elimu360 Accounts</h1><p id="schoolMotto" style="font-style:italic"></p><p>Accounts & Finance</p><p id="countryLabel"></p><div id="roleBar"></div></header>
+<nav id="tabs"></nav><div id="trialBar"></div><div class="wrap" id="app"></div><button class="fab" id="vcBtn" onclick="openVotesCharts()" title="Kenya votes and chart of accounts">📖 Votes &amp; Charts</button><button class="fab" id="helpBtn" onclick="openGuide()" title="User Guide" aria-label="User Guide">?</button><footer>Powered by Elimu360 Technologies</footer>
+<div id="toast"></div>
+<div id="modal" onclick="if(event.target===this)closeModal()"><div id="modalCard"></div></div>
+<div id="pinBox"><div id="pinCard"><h3 id="pinTitle">Enter PIN</h3><input id="pinInput" type="password" inputmode="numeric" placeholder="PIN" onkeydown="if(event.key==='Enter')confirmPin()"><button class="btn" onclick="confirmPin()">Login</button><button class="btn btn2" onclick="pinBox.style.display='none'">Cancel</button></div></div>
+<script>window.onerror=function(m,s,l){alert('Error: '+m+' line '+l)};
+const PACK={
+Kenya:{cur:"KES",mobile:"M-Pesa",bank2:"Capitation",gov:"Capitation - Government",deduct:["PAYE Payable","NSSF Payable","SHIF Payable","Housing Levy Payable"],vh:["Tuition","P.E","E.W.C","L.T.T","R.M.I","A.C.T","B & F","Medical","SMASSE","M & I","Admin","Uniform","Books","Stationery","Lunch","Transport","Development","P.T.A","Library","Laboratory","Sports","Security","Contingency"]},
+Uganda:{cur:"UGX",mobile:"MTN MoMo",bank2:"UPE / USE",gov:"UPE / USE Grant",deduct:["PAYE Payable","NSSF Payable","LST Payable"],vh:["Tuition","Boarding","P.T.A","Development","Lunch","Transport","Uniform","Books","Stationery","Medical","Activity","Exams - UNEB","Administration","Computer","Library","Laboratory","Sports","Security","Utilities","Maintenance","Insurance","Contingency"]},
+Tanzania:{cur:"TZS",mobile:"Mixx by Yas",bank2:"Capitation",gov:"Capitation Grant",deduct:["PAYE Payable","NSSF Payable","NHIF Payable","SDL Payable","WCF Payable"],vh:["Tuition","Boarding","PTA","Development","Lunch","Transport","Uniform","Books","Stationery","Medical","Activity","Exams - NECTA","Administration","Computer","Library","Laboratory","Sports","Security","Utilities","Maintenance","Insurance","Contingency"]},
+Rwanda:{cur:"RWF",mobile:"MTN MoMo",bank2:"Capitation",gov:"Capitation Grant",deduct:["PAYE Payable","RSSB Pension Payable","RSSB Medical Payable","Maternity Leave Payable"],vh:["Tuition","Boarding","PTA","Development","Lunch","Transport","Uniform","Books","Stationery","Medical","Activity","Exams - REB","Administration","Computer","Library","Laboratory","Sports","Security","Utilities","Maintenance","Insurance","Contingency"]},
+"South Sudan":{cur:"SSP",mobile:"MTN MoMo",bank2:"Capitation",gov:"Capitation Grant",deduct:["PAYE Payable","Pension Payable"],vh:["Tuition","Boarding","PTA","Development","Lunch","Transport","Uniform","Books","Stationery","Medical","Activity","Exams","Administration","Computer","Library","Laboratory","Sports","Security","Utilities","Maintenance","Insurance","Contingency"]}
+};
+/* Storage: every school's data is kept under its own School ID, e.g. e360_SCH-123_students. */
+const LS=window.localStorage;
+let SID=LS.getItem("e360_active")||"";
+function legacyKeys(){let ks=[];for(let i=0;i<LS.length;i++){let k=LS.key(i);if(/^e360_/.test(k)&&k!=="e360_active"&&!/^e360_SCH-/.test(k))ks.push(k)}return ks}
+(function migrateLegacy(){try{let old=LS.getItem("e360_school"),s=old&&JSON.parse(old);if(!s||!s.id)return;legacyKeys().forEach(k=>{let nk="e360_"+s.id+"_"+k.slice(5);if(LS.getItem(nk)==null)LS.setItem(nk,LS.getItem(k));LS.removeItem(k)});if(!SID){SID=s.id;LS.setItem("e360_active",SID)}}catch(e){}})();
+function lsGet(k){return SID?LS.getItem("e360_"+SID+"_"+k):LS.getItem("e360_"+k)}
+function lsSet(k,v){if(SID)LS.setItem("e360_"+SID+"_"+k,v)}
+function listSchools(){let out=[];for(let i=0;i<LS.length;i++){let m=/^e360_(SCH-[^_]+)_school$/.exec(LS.key(i));if(m)try{let s=JSON.parse(LS.getItem(LS.key(i)));if(s)out.push({id:m[1],name:s.name||m[1]})}catch(e){}}return out}
+function switchSchool(id){if(role!=="Admin"&&school)return msg("Director/Admin only");LS.setItem("e360_active",id);location.reload()}
+function newSchool(){if(role!=="Admin")return msg("Director/Admin only");if(!confirm("Set up another school on this device? This school's data stays saved and you can switch back."))return;LS.setItem("e360_active","");location.reload()}
+const DEFAULT_PINS={Bursar:"1111",Headteacher:"2222",Admin:"9999"};
+let PINS=Object.assign({},DEFAULT_PINS,JSON.parse(lsGet("pins")||"{}"));let pendingRole="";
+let teachers=JSON.parse(lsGet("teachers")||"[]"),teacherId=lsGet("teacherId")||"";
+let users=JSON.parse(lsGet("users")||"[]"),userId=lsGet("userId")||"";
+const ROLE_LABEL={Admin:"Director/Admin"};function roleLabel(r){return ROLE_LABEL[r]||r}
+function curTeacher(){return role==="Teacher"?teachers.find(t=>t.id===teacherId)||null:null}
+function curUser(){return role!=="Teacher"&&role!=="Admin"?users.find(u=>u.id===userId&&u.role===role)||null:null}
+function whoAmI(){let T=curTeacher(),U=curUser();return T?"Teacher - "+T.name:U?U.role+" - "+U.name:roleLabel(role)}
+function canEditQuiet(){return role!=="Teacher"}
+function canEdit(){if(role==="Teacher"){msg("Teachers can only view their class.");return false}if(role==="Headteacher")return confirm("Boss Override: Bursar normally prepares. Approve this change as Headteacher?");return true}
+function msg(t){toast.innerText=t;toast.style.display="block";setTimeout(()=>toast.style.display="none",2500)}
+let school=JSON.parse(lsGet("school")||"null");
+let country=(school&&school.country)||"Kenya",schoolType=(school&&school.schoolType)||"Public",role=lsGet("role")||"Bursar",year=Number(lsGet("year"))||new Date().getFullYear();
+if(role==="Teacher"&&!teachers.some(t=>t.id===teacherId))role="Bursar";
+function cur(){return(school&&school.currency)||PACK[country].cur}
+const CURRENCIES=["KES","UGX","TZS","RWF","SSP","USD"];
+function initials(n){return String(n||"").split(/\s+/).filter(w=>/^[A-Za-z0-9]/.test(w)&&!/^(of|and|the|&)$/i.test(w)).map(w=>w[0].toUpperCase()).join("").slice(0,3)}
+function logoText(){return(school&&school.logo)||initials(schoolName())}
+let theme=lsGet("theme")||"#0b3d2e";document.documentElement.style.setProperty("--theme",theme);
+let admFormat=lsGet("admFormat")||"Plain";
+let admPrefix=lsGet("admPrefix")||"DEMO";
+let nextAdm=Number(lsGet("nextAdm")||"1000");
+const COUNTRIES=["Kenya","Uganda","Tanzania","Rwanda","South Sudan"];
+function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]))}
+function schoolName(){return(school&&school.name)||"Elimu360 Accounts"}
+function saveSchool(){lsSet("school",JSON.stringify(school))}
+function moneyRuleFor(t){return{splitPercent:t==="Private"?1.5:0}}
+function schoolForm(px,s){s=s||{};let f=(id,l,v,ty)=>`<label id="${px+id}Lbl">${l}</label><input id="${px+id}" type="${ty||"text"}" value="${esc(v)}">`;return f("Name","School Name",s.name)+f("Motto","Motto",s.motto)+`<label>Country</label><select id="${px}Country" onchange="document.getElementById('${px}Currency').value=PACK[this.value].cur">${COUNTRIES.map(c=>`<option ${c===(s.country||"Kenya")?'selected':''}>${c}</option>`).join("")}</select><label>School Type</label><select id="${px}Type" onchange="dirLabels('${px}')">${["Private","Public"].map(t=>`<option ${t===(s.schoolType||"Private")?'selected':''}>${t}</option>`).join("")}</select>`+f("Phone","School Phone",s.phone,"tel")+f("Email","School Email",s.email,"email")+f("Director",dirTitle(s.schoolType||"Private")+" Name",s.directorName)+f("DirPhone",dirTitle(s.schoolType||"Private")+" Phone",s.directorPhone,"tel")+`<label>Currency</label><select id="${px}Currency">${CURRENCIES.map(c=>`<option ${c===(s.currency||PACK[s.country||"Kenya"].cur)?'selected':''}>${c}</option>`).join("")}</select><label>Logo Initials (up to 3 letters, shown at the top)</label><input id="${px}Logo" maxlength="3" value="${esc(s.logo||initials(s.name))}" placeholder="e.g. KHS" oninput="this.value=this.value.toUpperCase()">`+f("Head","Headteacher Name",s.headteacherName)+f("Bursar","Bursar Name",s.bursarName)}
+function dirTitle(t){return t==="Public"?"Principal/Headteacher":"Director"}
+function dirLabels(px){let t=document.getElementById(px+"Type").value;document.getElementById(px+"DirectorLbl").innerText=dirTitle(t)+" Name";document.getElementById(px+"DirPhoneLbl").innerText=dirTitle(t)+" Phone"}
+function readSchoolForm(px){let g=id=>document.getElementById(px+id).value.trim();return{name:g("Name"),motto:g("Motto"),country:g("Country"),schoolType:g("Type"),phone:g("Phone"),email:g("Email"),directorName:g("Director"),directorPhone:g("DirPhone"),currency:g("Currency"),logo:g("Logo").toUpperCase().slice(0,3),headteacherName:g("Head"),bursarName:g("Bursar")}}
+function registerSchool(){let f=readSchoolForm("reg");if(!f.name)return msg("Enter School Name");let fromLegacy=!SID;school={id:SID||"SCH-"+Date.now(),...f,status:"Active",modules:{accounts:true,exams:false,library:false},moneyRule:moneyRuleFor(f.schoolType),createdAt:new Date().toISOString()};SID=school.id;LS.setItem("e360_active",SID);saveSchool();save();if(fromLegacy)legacyKeys().forEach(k=>LS.removeItem(k));country=school.country;schoolType=school.schoolType;addAudit("REGISTER SCHOOL","",school.id+" "+school.name,"School registered");renderTabs();render();msg("School registered "+school.id)}
+function updateSchool(){if(!canEdit())return;let f=readSchoolForm("ep");if(!f.name)return msg("Enter School Name");let before=school.name;Object.assign(school,f,{moneyRule:moneyRuleFor(f.schoolType)});saveSchool();country=school.country;schoolType=school.schoolType;addAudit("EDIT SCHOOL",before,school.name,"School profile updated");render();msg("School profile saved")}
+function setCountry(c){if(!canEdit())return render();let oldCur=PACK[country].cur;country=c;if(school){school.country=c;if(!school.currency||school.currency===oldCur)school.currency=PACK[c].cur;saveSchool()}render()}
+function setSchoolType(t){if(!canEdit())return render();schoolType=t;if(school){school.schoolType=t;school.moneyRule=moneyRuleFor(t);saveSchool()}render()}
+function genAdm(){let n=String(nextAdm).padStart(3,"0");if(admFormat==="Year/Number")return year+"/"+n;if(admFormat==="Number/Year")return n+"/"+year;if(admFormat==="Prefix-Number")return admPrefix+"-"+nextAdm;return String(nextAdm)}
+function setAdm(k,v){if(!canEdit())return render();if(k==="format")admFormat=v;if(k==="prefix")admPrefix=String(v).trim();if(k==="next")nextAdm=Number(v)||nextAdm;addAudit("ADM SETTINGS","",admFormat+" "+admPrefix+" "+nextAdm,"Admission number settings changed");save();render()}
+const CODEMAP={};Object.entries(PACK).forEach(([c,p])=>p.vh.forEach((v,i)=>CODEMAP[c+v]=String(5100+i*10)));
+function codeFor(name){return CODEMAP[name]||("58"+String([...name].reduce((a,ch)=>a+ch.charCodeAt(0)*7,0)%90).padStart(2,"0"))}
+function COA(){let p=PACK[country];return[
+{code:"1110",name:"Cash on Hand",type:"Asset"},{code:"1120",name:"Bank - Main Account",type:"Asset"},{code:"1130",name:"Bank - "+p.bank2+" Account",type:"Asset"},{code:"1140",name:"Bank - PTA Account",type:"Asset"},{code:"1150",name:p.mobile,type:"Asset"},{code:"1160",name:"Debtors - Student Fees",type:"Asset"},{code:"1210",name:"Land",type:"Asset"},{code:"1220",name:"Buildings",type:"Asset"},{code:"1230",name:"Furniture & Fittings",type:"Asset"},{code:"1240",name:"Computers & ICT",type:"Asset"},{code:"1250",name:"Motor Vehicles / School Bus",type:"Asset"},{code:"1280",name:"Accumulated Depreciation",type:"Asset"},
+{code:"2110",name:"Creditors - Suppliers",type:"Liability"},{code:"2120",name:"Fees Received in Advance",type:"Liability"},
+...p.deduct.map((d,i)=>({code:"213"+i,name:d,type:"Liability"})),
+{code:"3110",name:"Accumulated Fund",type:"Equity"},
+{code:"4110",name:"Tuition Fees",type:"Income"},{code:"4120",name:"Boarding Fees",type:"Income"},{code:"4130",name:p.gov,type:"Income"},{code:"4140",name:"Other Charges",type:"Income"},{code:"4150",name:"Donations",type:"Income"},{code:"4160",name:"PTA Contributions",type:"Income"},
+...voteHeads[country].map(v=>({code:v.code,name:v.name,type:"Expense",vh:true})),
+{code:"5900",name:"Depreciation Expense",type:"Expense"},{code:"5910",name:"Bank Charges",type:"Expense"}];}
+let voteHeads=JSON.parse(lsGet("v4_vh")||"null")||{};
+function migrateVH(){Object.keys(PACK).forEach(c=>{if(!Array.isArray(voteHeads[c]))voteHeads[c]=[...PACK[c].vh];voteHeads[c]=voteHeads[c].map(v=>typeof v==="string"?{name:v,code:codeFor(c+v),amount:0,pct:0}:{name:String(v.name||""),code:String(v.code||codeFor(c+v.name)),amount:Number(v.amount||0),pct:Number(v.pct||0)})})}
+migrateVH();
+let ledger=JSON.parse(lsGet("v4_ledger")||"null");
+let audit=JSON.parse(lsGet("v4_audit")||"[]");
+let budgets=JSON.parse(lsGet("v4_budgets")||"{}");
+let assets=JSON.parse(lsGet("v4_assets")||"[]");
+let closed=JSON.parse(lsGet("v4_closed")||"{}");
+const LEVELS={"Pre-Primary":["PP1","PP2"],"Primary":["Grade 1","Grade 2","Grade 3","Grade 4","Grade 5","Grade 6"],"Junior Secondary":["Grade 7","Grade 8","Grade 9"],"Senior Secondary":["Grade 10","Grade 11","Grade 12","Form 3","Form 4"]};
+const STREAMS=["None","A","B","C","D","East","West","North","South"];
+let classes=JSON.parse(lsGet("classes")||"[]");
+function saveClasses(){lsSet("classes",JSON.stringify(classes))}
+function classLabel(c){return c.grade+(c.stream&&c.stream!=="None"?" "+c.stream:"")}
+function gradeOpts(level){return(LEVELS[level]||[]).map(g=>`<option>${g}</option>`).join("")}
+function addClass(){if(!canEdit())return;let level=cLevel.value,grade=cGrade.value,stream=cStream.value;if(!LEVELS[level]||!LEVELS[level].includes(grade))return msg("Select Grade/Form");let c={level,grade,stream};let label=classLabel(c);if(classes.some(x=>classLabel(x).toLowerCase()===label.toLowerCase()))return msg("Class already exists");classes.push({id:"CLS-"+Date.now(),...c});saveClasses();addAudit("ADD CLASS","",label,"Class added");render();msg("Class added "+label)}
+let pendingDelClass=null;function deleteClass(id){if(!canEdit())return;let c=classes.find(x=>x.id===id);if(!c)return;if(pendingDelClass!==id){pendingDelClass=id;msg("Tap Delete again to confirm, or wait to cancel");setTimeout(()=>pendingDelClass=null,4000);return}pendingDelClass=null;classes=classes.filter(x=>x.id!==id);saveClasses();addAudit("DELETE CLASS",classLabel(c),"","Class deleted");render();msg("Deleted "+classLabel(c))}
+const FEE_YEARS=[2026,2027,2028],TERMS=["Term 1","Term 2","Term 3"];
+function billed(s){return(s.invoices||[]).reduce((a,i)=>a+Number(i.amount||0),0)}
+function paidOf(s){return(s.payments||[]).reduce((a,p)=>a+Number(p.amount||0),0)}
+function syncBal(s){s.balance=billed(s)-paidOf(s)}
+function migrateStudent(s){if(!Array.isArray(s.invoices)){let b=Number(s.balance||0);s.invoices=b?[{id:"INV-OPEN-"+s.adm,year:"",term:"Opening balance",amount:b,date:""}]:[]}if(!Array.isArray(s.payments))s.payments=[];if(s.gender==null)s.gender="";syncBal(s);return s}
+function isDemoStudent(s){return s&&s.name==="Demo Student"&&String(s.adm)==="123"}
+let students=(JSON.parse(lsGet("students")||"null")||[]).filter(s=>s&&!isDemoStudent(s)).map(migrateStudent);
+let fees=JSON.parse(lsGet("fees")||"[]");
+let billYear=Number(lsGet("billYear")||"2026");if(!FEE_YEARS.includes(billYear))billYear=2026;
+let billTerm=lsGet("billTerm")||"Term 1";if(!TERMS.includes(billTerm))billTerm="Term 1";
+let feeSel={cls:"",year:billYear,term:billTerm},stuSel="";
+const DEMO_GL={V1:"Fees invoiced Adm 123",V2:"Parent paid fees Adm 123",V3:"Electricity paid"};
+ledger=(ledger||[]).filter(e=>DEMO_GL[e.id]!==e.narration);
+audit=audit.filter(a=>!(a.after==="Demo approved"&&a.reason==="Demo check"));
+let vseq=JSON.parse(lsGet("vseq")||"{}");
+function nextVoucher(px){vseq[px]=(vseq[px]||0)+1;return px+"-"+String(vseq[px]).padStart(4,"0")}
+function vType(n){n=String(n||"");return/^Fees invoiced/i.test(n)?"INV":/^(Fee payment|Parent paid)/i.test(n)?"RCT":/revers/i.test(n)?"REV":/^Opening balance/i.test(n)?"OB":"JV"}
+function migrateVouchers(){let map={};[...ledger].reverse().forEach(e=>{let id=String(e.id);if(/^V\d{6,}$/.test(id)||/^OPEN\d{4}$/.test(id)){if(!map[id])map[id]=nextVoucher(vType(e.narration));e.oldId=id;e.id=map[id]}})}
+migrateVouchers();
+let ACC={},rSel="";
+function accName(c){return ACC[c]?ACC[c]+" ("+c+")":String(c)}
+function save(){lsSet("v4_ledger",JSON.stringify(ledger));lsSet("v4_audit",JSON.stringify(audit));lsSet("v4_budgets",JSON.stringify(budgets));lsSet("v4_assets",JSON.stringify(assets));lsSet("v4_vh",JSON.stringify(voteHeads));lsSet("v4_closed",JSON.stringify(closed));lsSet("students",JSON.stringify(students));lsSet("admFormat",admFormat);lsSet("admPrefix",admPrefix);lsSet("nextAdm",nextAdm);saveClasses();lsSet("fees",JSON.stringify(fees));lsSet("billYear",billYear);lsSet("billTerm",billTerm);lsSet("vseq",JSON.stringify(vseq));lsSet("teachers",JSON.stringify(teachers));lsSet("pins",JSON.stringify(PINS));lsSet("users",JSON.stringify(users));}
+function fmt(n){return Number(n||0).toLocaleString()+" "+cur()}
+function entries(){return ledger.filter(e=>(!e.country||e.country===country)&&(!e.year||e.year===year))}
+function bal(code){let b=0;entries().forEach(e=>{if(e.debit===code)b+=e.amount;if(e.credit===code)b-=e.amount});return b}
+function addAudit(a,b,c,r){audit.unshift({date:new Date().toLocaleString(),user:whoAmI(),action:a,before:b,after:c,reason:r});save()}
+function setRole(r){pendingRole=r;pinTitle.innerText=r==="Teacher"?"Enter Teacher PIN":"Enter PIN for "+roleLabel(r);pinInput.value="";pinBox.style.display="flex";pinInput.focus()}
+function confirmPin(){let v=pinInput.value.trim();if(pendingRole==="Teacher"){let t=teachers.find(x=>x.pin===v);if(!t)return msg(teachers.length?"Wrong PIN":"No teachers yet. Admin adds teachers in Settings.");role="Teacher";teacherId=t.id;userId="";lsSet("userId","");lsSet("teacherId",t.id);lsSet("role",role);pinBox.style.display="none";tab="Students";stuSel=t.cls;addAudit("LOGIN","","Teacher "+t.name,"PIN login - class "+t.cls);renderTabs();render();return msg("Welcome "+t.name+" - "+t.cls)}
+let u=pendingRole!=="Admin"&&users.find(x=>x.role===pendingRole&&x.pin===v);if(!u&&v!==PINS[pendingRole])return msg("Wrong PIN");role=pendingRole;teacherId="";userId=u?u.id:"";lsSet("role",role);lsSet("teacherId","");lsSet("userId",userId);pinBox.style.display="none";addAudit("LOGIN","",whoAmI(),"PIN login");renderTabs();render();msg("Welcome "+(u?u.name:roleLabel(role)))}
+function setYear(y){year=Number(y);lsSet("year",year);render()}
+function post(d,c,amt,narr,fund){if(!canPost())return;amt=Number(amt);if(!amt||amt<=0)return alert("Enter amount");if(d===c)return msg("Blocked: Debit and Credit cannot be same account");if(!narr)return msg("Enter narration");let id=nextVoucher("JV");ledger.unshift({id,date:new Date().toLocaleDateString(),debit:d,credit:c,amount:amt,narration:narr,fund:fund||"General",country,year});addAudit("POST "+id,"",narr+" "+amt,"Double entry "+accName(d)+" / "+accName(c));save();render();msg("Posted "+fmt(amt));return id}
+const TABS=["Students","Classes Setup","Fee Structure","Receipt","VoteHeads","Journal","Ledger","Budget","Assets","Statements","Board Report","Reconciliation","Audit Check","Audit Trail","School Setup","Settings","Install"];let tab="Students";
+const TEACHER_TABS=["Students","Install"];
+function visibleTabs(){return role==="Teacher"?TEACHER_TABS:TABS}
+function renderTabs(){tabs.style.display=school?"":"none";if(!school){tabs.innerHTML="";return}if(!visibleTabs().includes(tab))tab="Students";tabs.innerHTML=visibleTabs().map(t=>`<button class="${t===tab?'active':''}" onclick="tab='${t}';renderTabs();render()">${t}</button>`).join("")}
+function opts(list){return list.map(a=>`<option value="${a.code}">${a.code} - ${a.name}</option>`).join("")}
+function totals(){let inc=0,exp=0,ass=0,liab=0;COA().forEach(a=>{let b=bal(a.code);if(a.type==="Income")inc+=-b;if(a.type==="Expense")exp+=b;if(a.type==="Asset")ass+=b;if(a.type==="Liability")liab+=-b});return{inc,exp,ass,liab,surplus:inc-exp}}
+function render(){schoolTitle.innerText=schoolName();document.title=school?schoolName()+" - Elimu360 Accounts":"Elimu360 - Accounts & Finance";let lg=school&&logoText();schoolLogo.innerText=lg||"";schoolLogo.style.display=lg?"flex":"none";renderTrial();schoolMotto.innerText=(school&&school.motto)||"";schoolMotto.style.display=school&&school.motto?"":"none";
+if(!school){roleBar.innerHTML="";countryLabel.innerText="";let others=listSchools();app.innerHTML=`<div class="card"><h2>School Setup</h2><p>Welcome to Elimu360. Set up your school to get started. Each school's data is saved separately on this device under its own School ID.</p>${schoolForm("reg",{})}<button class="btn" onclick="registerSchool()">Save</button>${others.length?`<p class="muted">Or go back to a school already on this device:</p>${others.map(o=>`<button class="mini" data-id="${esc(o.id)}" onclick="switchSchool(this.dataset.id)">${esc(o.name)} (${esc(o.id)})</button>`).join("")}`:""}</div>`;return}
+let years=[];for(let y=2024;y<=2035;y++)years.push(y);
+if(!visibleTabs().includes(tab)){tab="Students";renderTabs()}let T=curTeacher();ACC=Object.fromEntries(COA().map(a=>[a.code,a.name]));
+roleBar.innerHTML=["Bursar","Headteacher","Admin","Teacher"].map(r=>`<button class="${r===role?'on':''}" onclick="setRole('${r}')">${r==="Teacher"&&T?"Teacher: "+esc(T.name):r===role&&curUser()?r+": "+esc(curUser().name):roleLabel(r)}</button>`).join("")+`<select onchange="setYear(this.value)">${years.map(y=>`<option value="${y}" ${y===year?'selected':''}>${y}</option>`).join("")}</select>`;
+countryLabel.innerText=country+" | "+(schoolType==="Public"?"IPSAS":"IFRS")+" Accrual | "+cur()+" | "+year+(closed[country+year]?" | CLOSED":"");let coa=COA(),p=PACK[country],t=totals();
+if(tab==="Students"){let list=T
+?students.filter(s=>s.cls===T.cls):students,tb=0,tp=0;list.forEach(s=>{tb+=billed(s);tp+=paidOf(s)});let labels=classes.map(classLabel),sc=labels.includes(stuSel)?stuSel:labels[0];
+app.innerHTML=`${T?`<div class="card"><h2>My Class: ${esc(T.cls)}</h2><p class="muted">Logged in as ${esc(T.name)}. Teachers can view their class list, balances and payment history.</p></div>`:""}<div class="stats"><div class="stat"><small>Total Students</small><b id="dStudents">${list.length}</b></div><div class="stat"><small>Total Billed</small><b id="dBilled">${fmt(tb)}</b></div><div class="stat"><small>Total Paid</small><b id="dPaid" class="green">${fmt(tp)}</b></div><div class="stat"><small>Total Balance</small><b id="dBalance" class="${tb-tp>0?'red':''}">${fmt(tb-tp)}</b></div></div>
+${T?"":`<div class="card"><h2>Billing Period</h2><div class="row"><div><label>Academic Year</label><select id="bYear" onchange="setBill('year',this.value)">${FEE_YEARS.map(y=>`<option ${y===billYear?'selected':''}>${y}</option>`).join("")}</select></div><div><label>Term</label><select id="bTerm" onchange="setBill('term',this.value)">${TERMS.map(x=>`<option ${x===billTerm?'selected':''}>${x}</option>`).join("")}</select></div></div><p class="muted">New students are billed automatically from the Fee Structure for their class in this year and term.</p></div>
+<div class="card"><h2>Add Student</h2><label>Full Name</label><input id="sName"><label>Admission Number - Auto, you can edit</label><input id="sAdm" value="${esc(genAdm())}"><label>Gender</label><select id="sGender"><option value="">Select gender</option><option>Male</option><option>Female</option></select><label>Class</label>${classes.length?`<select id="sCls" onchange="stuSel=this.value;feeHint()">${labels.map(l=>`<option ${l===sc?'selected':''}>${esc(l)}</option>`).join("")}</select><p id="sFeeHint"></p>`:`<p class="red" id="noClassMsg">Add classes first in Classes Setup</p><button class="btn btn2" onclick="tab='Classes Setup';renderTabs();render()">Go to Classes Setup</button>`}<label>Parent/Guardian Phone with country code</label><input id="sPhone" type="tel" placeholder="2547..."><button class="btn" onclick="addStudent()">Add Student</button><label>Import Students CSV - Adm,Name,Class,Phone,Balance</label><input type="file" accept=".csv" onchange="importCSV(this)" style="display:none"><button class="btn btn2" onclick="this.previousElementSibling.click()">📥 Import CSV</button>`}
+<div class="card"><h2>${T?"Students in "+esc(T.cls):"Students"} (${list.length})</h2>${list.length?`<button class="btn" onclick="window.print()">🖨 Print List</button><button class="btn btn2" onclick="document.querySelectorAll('#stuTable tr').forEach((r,i)=>{if(i)r.style.display=parseFloat(r.cells[7].textContent.replace(/[^0-9.-]/g,''))>0?'':'none'})">⚠️ Defaulters Only</button><button class="btn btn2" onclick="document.querySelectorAll('#stuTable tr').forEach(r=>r.style.display='')">Show All</button><button class="btn btn2" onclick="let t=document.getElementById('stuTable');[...t.rows].slice(1).sort((a,b)=>parseFloat(b.cells[7].textContent.replace(/[^0-9.-]/g,''))-parseFloat(a.cells[7].textContent.replace(/[^0-9.-]/g,''))).forEach(r=>t.appendChild(r))">⬇️ Sort by Balance</button><button class="btn" onclick="let s=0;document.querySelectorAll('#stuTable tr').forEach((r,i)=>{if(i&&r.style.display!='none')s+=parseFloat(r.cells[7].textContent.replace(/[^0-9.-]/g,''))||0});alert('Total Owed: '+s.toLocaleString()+' KES')">💰 Total Owed</button><button class="btn btn2" onclick="let n=String.fromCharCode(10);let t='Fee Defaulters:'+n;document.querySelectorAll('#stuTable tr').forEach((r,i)=>{if(i){let b=parseFloat(r.cells[7].textContent.replace(/[^0-9.-]/g,''));if(b>0)t+=r.cells[0].textContent.trim()+' - '+b.toLocaleString()+' KES - '+r.cells[4].textContent.trim()+n}});navigator.clipboard.writeText(t);alert('Copied!'+n+t)">📋 Copy Defaulters</button><button class="btn" onclick="let a=prompt('Enter Adm No');let f=0;document.querySelectorAll('#stuTable tr').forEach((r,i)=>{if(i&&r.cells[1].textContent.trim()==a){f=1;let p=r.cells[4].textContent.trim();if(p[0]=='0')p='254'+p.slice(1);let m='Hello, fee balance for '+r.cells[0].textContent.trim()+' is '+r.cells[7].textContent.trim()+' KES. Please pay. Thank you.';window.open('https://wa.me/'+p+'?text='+encodeURIComponent(m))}});if(!f)alert('Adm No not found')">📲 WhatsApp Reminder</button><input placeholder="Search name / adm / class / phone" oninput="let q=this.value.toLowerCase();document.querySelectorAll('#stuTable tr').forEach((r,i)=>{if(i)r.style.display=r.textContent.toLowerCase().includes(q)?'':'none'})"><p class="muted">Click a student's name to see their payment history.</p><div class="scroll"><table id="stuTable"><tr><th>Name</th><th>Adm No</th><th>Class</th><th>Gender</th><th>Parent Phone</th><th>Total Billed</th><th>Total Paid</th><th>Balance</th>${T?"":"<th></th>"}</tr>${list.map(s=>{let b=billed(s),pd=paidOf(s);return `<tr><td><a href="#" data-adm="${esc(s.adm)}" onclick="openHistory(this.dataset.adm);return false"><b>${esc(s.name)}</b></a></td><td>${esc(s.adm)}</td><td>${esc(s.cls)}</td><td>${esc(s.gender)}</td><td>${esc(s.phone)}</td><td class="nw">${fmt(b)}</td><td class="green nw">${fmt(pd)}</td><td class="${b-pd>0?'red':'green'} nw"><b>${fmt(b-pd)}</b></td>${T?"":`<td class="nw"><button class="mini pay" data-adm="${esc(s.adm)}" onclick="openPay(this.dataset.adm)">Pay</button><button class="mini" onclick="editStudent(this.nextElementSibling.dataset.adm)">Edit</button><button class="mini" onclick="waRemind(this)">WhatsApp</button><button class="mini del" data-adm="${esc(s.adm)}" onclick="deleteStudent(this.dataset.adm)">Delete</button></td>`}</tr>`}).join("")}</table></div>`:`<p>${T?"No students in this class yet.":"No students yet. Add your first student above."}</p>`}</div>`;feeHint()}
+if(tab==="Fee Structure"){let labels=classes.map(classLabel),sc=labels.includes(feeSel.cls)?feeSel.cls:labels[0],ex=sc?findFee(sc,feeSel.year,feeSel.term):null,dr=feeDraft&&feeDraft.cls===sc&&feeDraft.year===feeSel.year&&feeDraft.term===feeSel.term?feeDraft:null,fv=dr||ex;let sorted=[...fees].sort((a,b)=>a.year-b.year||String(a.term).localeCompare(b.term)||String(a.cls).localeCompare(b.cls));
+app.innerHTML=`<div class="card"><h2>Fee Structure</h2>${classes.length?`<label>Class</label><select id="fCls" onchange="loadFee()">${labels.map(l=>`<option ${l===sc?'selected':''}>${esc(l)}</option>`).join("")}</select>`:`<p class="red">Add classes first in Classes Setup</p><button class="btn btn2" onclick="tab='Classes Setup';renderTabs();render()">Go to Classes Setup</button>`}<div class="row"><div><label>Academic Year</label><select id="fYear" onchange="loadFee()">${FEE_YEARS.map(y=>`<option ${y===feeSel.year?'selected':''}>${y}</option>`).join("")}</select></div><div><label>Term</label><select id="fTerm" onchange="loadFee()">${TERMS.map(x=>`<option ${x===feeSel.term?'selected':''}>${x}</option>`).join("")}</select></div></div><div class="row"><div><label>Tuition Fee</label><input id="fTuition" type="number" min="0" value="${fv?fv.tuition:''}" oninput="feeTotalPreview()"></div><div><label>Other Charges</label><input id="fOther" type="number" min="0" value="${fv?fv.other:''}" oninput="feeTotalPreview()"></div></div><label>Notes</label><input id="fNotes" value="${fv?esc(fv.notes||""):""}" placeholder="e.g. Part payment"><p>Total: <b id="fTotal">${fmt(fv?money(Number(fv.tuition||0)+Number(fv.other||0)):0)}</b></p><p id="fNote" class="muted">${ex?"A fee is already saved for this class, year and term. Saving updates it.":""}</p><button class="btn" onclick="saveFee()">Save Fee</button><p class="muted">Director/Admin and Bursar can save fees. Saving bills every student in the class for that year and term.</p></div>
+<div class="card"><h2>Saved Fees (${fees.length})</h2>${fees.length?`<div class="scroll"><table id="feeTable"><tr><th>Class</th><th>Year</th><th>Term</th><th>Tuition</th><th>Other Charges</th><th>Total</th><th>Notes</th><th></th></tr>${sorted.map(f=>`<tr><td><b>${esc(f.cls)}</b></td><td>${esc(f.year)}</td><td>${esc(f.term)}</td><td>${fmt(f.tuition)}</td><td>${fmt(f.other)}</td><td><b>${fmt(f.total)}</b></td><td>${esc(f.notes||"")}</td><td><button class="mini del" data-id="${esc(f.id)}" onclick="deleteFee(this.dataset.id)">Delete</button></td></tr>`).join("")}</table></div>`:"<p>No fees saved yet.</p>"}</div>`}
+if(tab==="Classes Setup"){let lv=Object.keys(LEVELS);classes.sort((a,b)=>lv.indexOf(a.level)-lv.indexOf(b.level)||String(a.grade).localeCompare(String(b.grade),undefined,{numeric:true})||String(a.stream).localeCompare(String(b.stream)));app.innerHTML=`<div class="card"><h2>Classes Setup</h2><label>Level</label><select id="cLevel" onchange="cGrade.innerHTML=gradeOpts(this.value)">${lv.map(l=>`<option>${l}</option>`).join("")}</select><label>Grade/Form</label><select id="cGrade">${gradeOpts(lv[0])}</select><label>Stream</label><select id="cStream">${STREAMS.map(x=>`<option>${x}</option>`).join("")}</select><button class="btn" onclick="addClass()">Add Class</button></div><div class="card"><h2>Saved Classes (${classes.length})</h2>${classes.length?`<table><tr><th>Class</th><th>Level</th><th></th></tr>${classes.map(c=>`<tr><td><b>${esc(classLabel(c))}</b></td><td>${esc(c.level)}</td><td><button onclick="deleteClass('${esc(c.id)}')">Delete</button></td></tr>`).join("")}</table>`:"<p>No classes yet. Add your first class above.</p>"}</div>`}
+if(tab==="Receipt"){let rf=students.filter(x=>!window.rQ||x.name.toLowerCase().includes(window.rQ.toLowerCase())||String(x.adm).includes(window.rQ));let s=(rf.length==1?rf[0]:stu(rSel))||students[0];rSel=s.adm;app.innerHTML=s?`<div class="card"><h2>Parent Receipt - ${year}</h2><label>Search Student</label><input placeholder="Type name or Adm, then tap outside" value="${esc(window.rQ||'')}" onchange="window.rQ=this.value;let f=students.filter(x=>x.name.toLowerCase().includes(window.rQ.toLowerCase())||String(x.adm).includes(window.rQ));if(f.length==1)rSel=f[0].adm;render()"><label>Student</label><select id="rAdm" onchange="rSel=this.value;render()">${students.filter(x=>!window.rQ||x.name.toLowerCase().includes(window.rQ.toLowerCase())||String(x.adm).includes(window.rQ)).map(x=>`<option value="${esc(x.adm)}" ${x===s?'selected':''}>Adm ${esc(x.adm)} - ${esc(x.name)} - - Balance ${fmt(billed(x)-paidOf(x))}</option>`).join("")}</select><div class="stats" style="margin-top:10px"><div class="stat"><small>Billed</small><b>${fmt(billed(s))}</b></div><div class="stat"><small>Paid</small><b class="green">${fmt(paidOf(s))}</b></div><div class="stat"><small>Balance</small><b id="rBal" class="${s.balance>0?'red':'green'}">${fmt(s.balance)}</b></div></div><label>Amount Paid</label><input id="rAmt" type="number" min="1"><button class="btn" onclick="sendReceipt()">Post Payment and Send WhatsApp Receipt</button><p>Payment posts to ${p.mobile}. Receipt opens WhatsApp to parent.</p></div><div class="card"><h2>Payment History - ${esc(s.name)} (Adm ${esc(s.adm)})</h2>${payTable(s,false)}</div>`:`<div class="card"><h2>Parent Receipt - ${year}</h2><p>No students yet. Add students in the Students tab first.</p></div>`}
+if(tab==="School Setup"){let ro=role!=="Admin",others=listSchools().filter(o=>o.id!==SID);app.innerHTML=`${ro?`<div class="card"><p class="red"><b>View only.</b> ${esc(roleLabel(role))} can view the school setup but cannot edit it.</p></div>`:""}<fieldset class="fs" ${ro?"disabled":""}><div class="card"><h2>School Setup</h2><p>School ID: <b>${esc(school.id)}</b> | Status: <b>${esc(school.status)}</b> | Licence: <b>${licenceOn()?"Activated":"Trial"}</b></p>${schoolForm("ep",school)}<button class="btn" onclick="updateSchool()">Save</button></div></fieldset><div class="card"><h2>Schools on this device</h2><p class="muted">Each school's students, fees, accounts and users are stored separately by School ID.</p><p>Current: <b>${esc(schoolName())}</b> (${esc(SID)})</p>${others.map(o=>`<button class="mini" ${role==="Admin"?"":"disabled"} data-id="${esc(o.id)}" onclick="switchSchool(this.dataset.id)">Switch to ${esc(o.name)}</button>`).join("")}<button class="btn btn2" ${role==="Admin"?"":"disabled"} onclick="newSchool()">Set up another school</button>${role==="Admin"?"":`<p class="muted">Director/Admin only.</p>`}</div>`}
+if(tab==="Settings"){let ro=!canEditQuiet(),dis=ro?"disabled":"",s=role==="Admin"||role==="Bursar"||role==="Headteacher",isDir=role==="Admin",uDis=isDir?"":"disabled",allUsers=[...users.map(u=>({...u,cls:""})),...teachers.map(t=>({...t,role:"Teacher"}))];app.innerHTML=`${ro?`<div class="card"><p class="red" id="viewOnly"><b>View only.</b> ${esc(roleLabel(role))} can view settings but cannot edit them, import a backup or close the year.</p></div>`:""}${isDir?directorCard():`<div class="card"><h2>Director / Admin</h2><p class="muted">Licence activation, Clean Start, Import Backup and Users are for the Director/Admin. Tap <b>Director/Admin</b> at the top and enter the PIN.</p></div>`}<div class="card"><h2>Settings</h2><fieldset class="fs" ${dis}><label>Country</label><select onchange="setCountry(this.value)">${Object.keys(PACK).map(c=>`<option ${c===country?'selected':''}>${c}</option>`).join("")}</select><label>School Type</label><select onchange="setSchoolType(this.value)"><option ${schoolType==="Public"?'selected':''}>Public</option><option ${schoolType==="Private"?'selected':''}>Private</option></select><label>Adm Format</label><select id="admFormatSel" onchange="setAdm('format',this.value)">${["Plain","Year/Number","Number/Year","Prefix-Number"].map(f=>`<option ${f===admFormat?'selected':''}>${f}</option>`).join("")}</select><label>Adm Prefix</label><input id="admPrefixIn" value="${esc(admPrefix)}" onchange="setAdm('prefix',this.value)"><label>Next Adm Number</label><input id="nextAdmIn" type="number" value="${nextAdm}" onchange="setAdm('next',this.value)"><p>Next Adm will be: <b id="nextAdmPreview">${esc(genAdm())}</b></p><label>Colour</label><div class="row"><button class="swatch" style="background:#0b3d2e" onclick="setTheme('#0b3d2e')">Green</button><button class="swatch" style="background:#1d4ed8" onclick="setTheme('#1d4ed8')">Blue</button><button class="swatch" style="background:#7c3aed" onclick="setTheme('#7c3aed')">Purple</button><button class="swatch" style="background:#b91c1c" onclick="setTheme('#b91c1c')">Red</button></div></fieldset>
+<button class="btn" onclick="backup()">Export Backup</button><button class="btn btn2" onclick="document.getElementById('restoreFile').click()">Restore Backup</button><input type="file" id="restoreFile" accept=".json" style="display:none" onchange="restore(this)"><fieldset class="fs" ${dis}>
+<button class="btn btn2" id="closeYearBtn" onclick="closeYear()">Close Year ${year} and Open ${year+1}</button></fieldset><p>Role: ${esc(whoAmI())}. Headteacher views only. Bursar posts and saves fees. Director/Admin manages school setup, users and licence.</p></div>
+<div class="card"><h2>PINs</h2>${ role==='Admin'?`<table id="pinTable"><tr><th>Login</th><th>PIN</th></tr>${["Bursar","Headteacher","Admin"].map(r=>`<tr><td>${roleLabel(r)} (main)</td><td><b>${esc(PINS[r])}</b></td></tr>`).join("")}${users.map(u=>`<tr><td>${esc(u.role)} - ${esc(u.name)}</td><td><b>${esc(u.pin)}</b></td></tr>`).join("")}${teachers.map(t=>`<tr><td>Teacher - ${esc(t.name)} (${esc(t.cls)})</td><td><b>${esc(t.pin)}</b></td></tr>`).join("")}</table><p class="muted">Tap a role button at the top and enter its PIN to log in. Change the default PINs before handing the device to others.</p>`:`<p>PINs are shown to the Director only. You can change your own PIN below.</p>`}</div>
+<div class="card" ${role==='Admin'?'':'style="display:none"'}><h2>Users (${allUsers.length})</h2><p class="muted">Director/Admin adds and removes users. Each user taps their role at the top and enters their own 4-digit PIN. A teacher's assigned class opens after login.</p>${allUsers.length?`<div class="scroll"><table id="userTable"><tr><th>Name</th><th>Role</th><th>Class</th>${showPins?"<th>PIN</th>":""}<th></th></tr>${allUsers.map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.role)}</td><td>${esc(u.cls||"-")}</td>${showPins?`<td>${esc(u.pin)}</td>`:""}<td><button class="mini del" ${uDis} data-id="${esc(u.id)}" onclick="removeUser(this.dataset.id)">Remove</button></td></tr>`).join("")}</table></div>`:"<p>No users yet. The main PINs above still work.</p>"}<fieldset class="fs" ${uDis}><label>Name</label><input id="uName"><label>Role</label><select id="uRole" onchange="uClsBox.style.display=this.value==='Teacher'?'':'none'">${["Bursar","Headteacher","Teacher"].map(r=>`<option>${r}</option>`).join("")}</select><div id="uClsBox" style="display:none"><label>Assigned Class</label>${classes.length?`<select id="uCls">${classes.map(c=>`<option>${esc(classLabel(c))}</option>`).join("")}</select>`:`<p class="red">Add classes first in Classes Setup</p>`}</div><label>4-digit PIN</label><input id="uPin" inputmode="numeric" maxlength="4" value="${genPin()}"><button class="btn" onclick="addUser()">Add User</button></fieldset>${isDir?"":`<p class="muted">Only the Director/Admin can add or remove users.</p>`}</div>
+<div class="card"><h2>Change PIN</h2><label>PIN for</label><select id="cpRole">${(role==="Admin"?["Bursar","Headteacher","Admin"]:[role]).map(r=>`<option value="${r}">${roleLabel(r)}</option>`).join("")}</select><label>Current PIN${role==="Admin"?" (or your Admin PIN)":""}</label><input id="cpOld" type="password" inputmode="numeric"><label>New PIN (4-6 digits)</label><input id="cpNew" type="password" inputmode="numeric"><label>Confirm New PIN</label><input id="cpNew2" type="password" inputmode="numeric"><button class="btn" onclick="changePin()">Change PIN</button></div>`}
+if(tab==="VoteHeads"){let vh=voteHeads[country].sort((a,b)=>a.code-b.code),al=allocation(),sa=0,sp=0,sc=0,ro=!canEditQuiet()?"disabled":"";vh.forEach(v=>{sa+=Number(v.amount||0);sp+=Number(v.pct||0);sc+=al.by[v.code]||0});sp=money(sp);let bad=sp&&Math.abs(sp-100)>0.01;
+app.innerHTML=`<div class="card"><h2>VoteHeads - ${country}</h2><p class="muted">Fee payments for ${year} are shared out to voteheads. The tuition part of each student's fee goes to Tuition only. Other charges are shared by the other voteheads using their % (or their amounts when no % is set), so E.W.C gets only its own share.</p><div class="scroll"><table class="wide" id="vhTable"><tr><th>#</th><th>Code</th><th>VoteHead</th><th>Amount</th><th>%</th><th>Collected ${year}</th><th></th></tr>${vh.map((v,i)=>`<tr><td>${i+1}</td><td>${esc(v.code)}</td><td>${esc(v.name)}</td><td class="nw">${fmt(v.amount)}</td><td>${money(v.pct)}%</td><td class="nw">${fmt(al.by[v.code])}</td><td class="nw"><button class="mini" ${ro} onclick="editVH(${i})">Edit</button><button class="mini del" ${ro} onclick="removeVH(${i})">Delete</button></td></tr>`).join("")}<tr><th></th><th></th><th>Total</th><th class="nw">${fmt(sa)}</th><th class="${bad?'red':''}">${sp}%</th><th class="nw">${fmt(sc)}</th><th></th></tr>${al.un?`<tr><td></td><td></td><td>Not yet allocated</td><td></td><td></td><td class="red nw">${fmt(al.un)}</td><td></td></tr>`:""}</table></div>${bad?`<p class="red">Percentages add up to ${sp}%, not 100%.</p>`:""}${al.un?`<p class="red">Some fees are not allocated. Add a Tuition votehead and set amounts or % for the other voteheads.</p>`:""}<button class="btn btn2" ${ro} onclick="pctFromAmounts()">Set % from amounts</button></div>
+<fieldset class="fs" ${ro}><div class="card"><h2>Add VoteHead</h2><p class="muted">Bursar prepares voteheads. Headteacher approves or uses Boss Override. Quick add:</p>${["Lunch","Transport","Exam","Graduation"].filter(n=>!vh.some(v=>v.name.toLowerCase()===n.toLowerCase())).map(n=>`<button class="chip" onclick="newVH.value='${n}';newVH.focus()">+ ${n}</button>`).join("")||`<span class="muted">Lunch, Transport, Exam and Graduation are already added.</span>`}<label>VoteHead Name</label><input id="newVH"><div class="row"><div><label>Code</label><input id="newVHCode" inputmode="numeric" value="${nextVHCode()}"></div><div><label>Amount</label><input id="newVHAmt" type="number" min="0"></div><div><label>%</label><input id="newVHPct" type="number" min="0" max="100" step="0.01"></div></div><button class="btn" onclick="addVH()">Add VoteHead</button></div></fieldset>`}
+if(tab==="Journal"){let debit=[...coa.filter(a=>a.type==="Asset"||a.type==="Expense"),...coa.filter(a=>a.type!=="Asset"&&a.type!=="Expense")];let credit=[...coa.filter(a=>a.type==="Income"||a.type==="Liability"||a.type==="Equity"),...coa.filter(a=>a.type==="Asset"||a.type==="Expense")];let je=entries();
+app.innerHTML=`<div class="card"><h2>Journal - ${year}</h2><label>Debit Account</label><select id="dAcc">${opts(debit)}</select><label>Credit Account</label><select id="cAcc">${opts(credit)}</select><div class="row"><div><label>Amount</label><input id="amt" type="number"></div><div><label>Fund</label><select id="fund"><option>General</option><option>${p.bank2}</option><option>PTA</option><option>Boarding</option></select></div></div><label>Narration</label><input id="narr"><button class="btn" onclick="post(dAcc.value,cAcc.value,amt.value,narr.value,fund.value)">Post Entry</button></div><div class="card"><h2>Journal Entries - ${year} (${je.length})</h2>${je.length?`<div class="scroll"><table class="wide" id="jTable"><tr><th>Date</th><th>Voucher</th><th>Account</th><th>Debit</th><th>Credit</th><th>Narration</th></tr>${je.map(e=>`<tr><td rowspan="2" class="nw">${esc(e.date)}</td><td rowspan="2" class="nw">${esc(e.id)}</td><td>${esc(accName(e.debit))}</td><td class="nw">${fmt(e.amount)}</td><td></td><td rowspan="2">${esc(e.narration)}</td></tr><tr><td style="padding-left:22px">${esc(accName(e.credit))}</td><td></td><td class="nw">${fmt(e.amount)}</td></tr>`).join("")}</table></div>`:"<p>No entries yet.</p>"}</div>`}
+if(tab==="Ledger"){app.innerHTML=`<div class="card"><h2>Ledger - ${year}</h2><div class="scroll"><table class="wide stack" id="ledTable"><tr><th>Voucher</th><th>Date</th><th>Debit</th><th>Credit</th><th>Amount</th><th>Narration</th></tr>${entries().map(e=>`<tr><td data-l="Voucher" class="nw"><b>${esc(e.id)}</b></td><td data-l="Date" class="nw">${esc(e.date)}</td><td data-l="Debit">${esc(accName(e.debit))}</td><td data-l="Credit">${esc(accName(e.credit))}</td><td data-l="Amount" class="nw">${fmt(e.amount)}</td><td data-l="Narration">${esc(e.narration)}</td></tr>`).join("")||"<tr><td colspan=6>No entries</td></tr>"}</table></div></div>`}
+if(tab==="Budget"){let al=allocation(),ro=!canEditQuiet()?"disabled":"";app.innerHTML=`<div class="card"><h2>Budget - ${year}</h2><div class="scroll"><table class="wide" id="budTable"><tr><th>VoteHead</th><th>Budget</th><th>Actual Collected</th><th>Spent</th><th>Balance</th><th>% Used</th></tr>${voteHeads[country].map(v=>{let k=country+v.name,b=budgets[k]||0,col=al.by[v.code]||0,act=Math.abs(bal(v.code)),pct=b?Math.round(act/b*100):0;return `<tr><td>${esc(v.name)}</td><td><input type="number" value="${b}" ${ro} data-k="${esc(k)}" onchange="setBudget(this.dataset.k,this.value)"></td><td class="nw">${fmt(col)}</td><td class="nw">${fmt(act)}</td><td class="nw">${fmt(b-act)}</td><td class="${pct>100||(!b&&act)?'red':'green'}">${pct}%</td></tr>`}).join("")}</table></div><p class="muted">Actual Collected is the share of fee payments allocated to each votehead (see VoteHeads). Spent is expenses posted to the votehead in the Journal.</p></div>`}
+if(tab==="Assets"){app.innerHTML=`<div class="card"><h2>Assets - ${year}</h2><p>Method: Straight Line</p><label>Asset Name</label><input id="aName"><div class="row"><div><label>Cost</label><input id="aCost" type="number"></div><div><label>Rate</label><select id="aRate"><option value="0">Land 0%</option><option value="2.5">Buildings 2.5%</option><option value="12.5">Bus 12.5%</option><option value="25">Motorbike 25%</option><option value="12.5">Furniture 12.5%</option><option value="30">Computers 30%</option><option value="20">Library 20%</option><option value="20">Lab Equipment 20%</option><option value="20">Office Equipment 20%</option><option value="20">Generator 20%</option></select></div></div><button class="btn" onclick="addAsset()">Add Asset</button><table><tr><th>Asset</th><th>Cost</th><th>Rate</th><th>Depreciation</th><th>Book Value</th></tr>${assets.map(a=>`<tr><td>${a.name}</td><td>${fmt(a.cost)}</td><td>${a.rate}%</td><td>${fmt(a.cost*a.rate/100)}</td><td>${fmt(a.cost-a.cost*a.rate/100)}</td></tr>`).join("")}</table></div>`}
+if(tab==="Statements"){let d=0,c=0;coa.forEach(a=>{let b=bal(a.code);if(b>0)d+=b;else c+=-b});
+app.innerHTML=`<div class="card"><h2>Financial Statements - ${schoolType==="Public"?"IPSAS":"IFRS"} ${year}</h2><p><b>Statement of Financial Performance</b><br>Income: ${fmt(t.inc)}<br>Expenses: ${fmt(t.exp)}<br><b>Surplus: ${fmt(t.surplus)}</b></p><p><b>Statement of Financial Position</b><br>Assets: ${fmt(t.ass)}<br>Liabilities: ${fmt(t.liab)}<br><b>Net Assets: ${fmt(t.ass-t.liab)}</b></p><p><b>Cash Flow Statement</b><br>Cash, Bank and ${p.mobile}: ${fmt(bal("1110")+bal("1120")+bal("1130")+bal("1140")+bal("1150"))}</p><p><b>Statement of Changes in Net Assets</b><br>Surplus: ${fmt(t.surplus)}<br>Closing Net Assets: ${fmt(t.ass-t.liab)}</p><p><b>Budget vs Actual</b><br>See Budget tab</p><p><b>Notes</b><br>1. Basis: ${schoolType==="Public"?"IPSAS":"IFRS"} Accrual. 2. Currency: ${p.cur}. 3. Depreciation: Straight Line.</p><p><b>Trial Balance</b><br>Debits: ${fmt(d)}<br>Credits: ${fmt(c)}<br><b>${d===c?"BALANCED":"NOT BALANCED"}</b></p><button class="btn" onclick="window.print()">Print / Save PDF</button></div>`}
+if(tab==="Board Report"){app.innerHTML=`<div class="card"><h2>${esc(schoolName())} - Board Report ${year}</h2><table><tr><th>Item</th><th>Amount</th></tr><tr><td>Money In - Income</td><td>${fmt(t.inc)}</td></tr><tr><td>Money Out - Expenses</td><td>${fmt(t.exp)}</td></tr><tr><td>Surplus</td><td>${fmt(t.surplus)}</td></tr><tr><td>Cash, Bank and ${p.mobile}</td><td>${fmt(bal("1110")+bal("1120")+bal("1130")+bal("1140")+bal("1150"))}</td></tr><tr><td>Debtors - Fees Owed</td><td>${fmt(bal("1160"))}</td></tr><tr><td>Creditors - School Owes</td><td>${fmt(t.liab)}</td></tr></table><p>Prepared by Bursar: <b>${esc(school.bursarName||"________________")}</b><br>Approved by Headteacher: <b>${esc(school.headteacherName||"________________")}</b></p><button class="btn" onclick="window.print()">Print / Save PDF</button></div>`}
+if(tab==="Reconciliation"){app.innerHTML=`<div class="card"><h2>Bank + ${p.mobile} Reconciliation - ${year}</h2><label>Book Balance</label><input id="bookBal" type="number" value="${bal("1120")+bal("1130")+bal("1140")+bal("1150")}"><label>Bank Statement Balance</label><input id="bankBal" type="number"><label>Deposit in Transit</label><input id="dit" type="number" value="0"><label>Unpresented Cheques</label><input id="unc" type="number" value="0"><button class="btn" onclick="doRecon()">Reconcile</button><div id="out"></div></div>`}
+if(tab==="Audit Check"){let d=0,c=0;coa.forEach(a=>{let b=bal(a.code);if(b>0)d+=b;else c+=-b});let checks=[["Trial Balance balanced",d===c],["No same account both sides",entries().every(e=>e.debit!==e.credit)],["All entries have narration",entries().every(e=>e.narration)],["Audit Trail has records",audit.length>0]];let pass=checks.every(x=>x[1]);
+app.innerHTML=`<div class="card"><h2>Audit Check - ${year}</h2><h3 class="${pass?'green':'red'}">${pass?"PASS":"FAIL"}</h3>${checks.map(x=>`<p>${x[1]?"PASS":"FAIL"} - ${x[0]}</p>`).join("")}<button class="btn" onclick="window.print()">Print / Save PDF</button></div>`}
+if(tab==="Audit Trail"){if(role==="Bursar"){app.innerHTML=`<div class="card"><h2>Audit Trail - ${year}</h2><p>Headteacher and Admin only.</p></div>`}else{app.innerHTML=`<div class="card"><h2>Audit Trail - ${year}</h2><table><tr><th>Date and Time</th><th>Who</th><th>Action</th><th>Before</th><th>After</th><th>Reason</th></tr>${audit.map(a=>`<tr><td>${a.date}</td><td>${a.user}</td><td>${a.action}</td><td>${a.before}</td><td>${a.after}</td><td>${a.reason}</td></tr>`).join("")}</table></div>`}}
+if(tab==="Install"){let st=isStandalone(),ready=!!deferred;app.innerHTML=`<div class="card"><h2>Install Elimu360</h2><p>Install Elimu360 as an app on your phone or computer. It opens in its own window and works offline.</p><p id="installStatus" class="${st||ready?'green':'muted'}"><b>${st?"Elimu360 is installed and running as an app.":ready?"Ready to install.":"Install not offered by this browser yet."}</b></p><button class="btn" id="installBtn" onclick="doInstall()" ${st?'disabled':''}>Install Elimu360</button><p id="installMsg">${st?"":ready?"Tap Install Elimu360, then Install.":esc(installHelp())}</p><p class="muted">Offline mode: ${navigator.serviceWorker&&navigator.serviceWorker.controller?"ready":"turns on after the app loads once online"}.</p></div>`}
+save();}
+function today(){let d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)}
+let glSeq=0;
+function gl(d,c,amt,narr,vno){ledger.unshift({id:vno||nextVoucher("JV"),date:new Date().toLocaleDateString(),debit:d,credit:c,amount:amt,narration:narr,fund:"General",country,year})}
+function canPost(){if(!canEdit())return false;if(closed[country+year]){msg("Year "+year+" is closed. Locked.");return false}return true}
+function methodAcc(m){return m==="Cash"?"1110":(m==="Bank"||m==="Cheque")?"1120":"1150"}
+function stu(adm){return students.find(s=>String(s.adm)===String(adm))}
+function money(v){return Math.round(Number(v||0)*100)/100}
+function feeKey(cls,y,t){return String(cls).toLowerCase()+"|"+y+"|"+t}
+function findFee(cls,y,t){return fees.find(f=>feeKey(f.cls,f.year,f.term)===feeKey(cls,y,t))}
+function feeTotalPreview(){if(window.fTotal)fTotal.innerText=fmt(money(fTuition.value)+money(fOther.value))}
+let feeDraft=null;
+function loadFee(){feeDraft=null;feeSel={cls:window.fCls?fCls.value:"",year:Number(fYear.value),term:fTerm.value};let f=feeSel.cls?findFee(feeSel.cls,feeSel.year,feeSel.term):null;fTuition.value=f?f.tuition:"";fOther.value=f?f.other:"";fNote.innerText=f?"A fee is already saved for this class, year and term. Saving updates it.":"";feeTotalPreview()}
+function bursarOnly(what){if(role==="Bursar")return true;modalCard.innerHTML=`<h3>Only Bursar can ${what}.</h3><p>You are logged in as <b>${esc(whoAmI())}</b>. Switch role to Bursar and enter the Bursar PIN to continue.</p><button class="btn" id="switchBursarBtn" onclick="closeModal();setRole('Bursar')">Switch role to Bursar</button><button class="btn btn2" onclick="closeModal()">Cancel</button>`;modal.style.display="flex";return false}
+function billClass(f){let n=0,a=0,lbl=f.year+" "+f.term;students.forEach(s=>{if(String(s.cls).toLowerCase()!==String(f.cls).toLowerCase())return;let inv=s.invoices.find(i=>Number(i.year)===Number(f.year)&&i.term===f.term);if(!inv){let vno=nextVoucher("INV");s.invoices.push({id:"INV-"+Date.now()+"-"+(++glSeq),year:f.year,term:f.term,tuition:f.tuition,other:f.other,amount:f.total,date:today(),gl:true,vno});if(f.tuition>0)gl("1160","4110",f.tuition,"Fees invoiced "+lbl+" Tuition Adm "+s.adm,vno);if(f.other>0)gl("1160","4140",f.other,"Fees invoiced "+lbl+" Other charges Adm "+s.adm,vno);n++}else if(inv.tuition!=null&&money(inv.amount)!==money(f.total)){let vno=nextVoucher("INV"),dt=money(f.tuition-Number(inv.tuition||0)),dov=money(f.other-Number(inv.other||0));const adj=(d,acc,w)=>{if(d>0)gl("1160",acc,d,"Fees adjusted "+lbl+" "+w+" Adm "+s.adm,vno);else if(d<0)gl(acc,"1160",-d,"Fees reduced "+lbl+" "+w+" Adm "+s.adm,vno)};adj(dt,"4110","Tuition");adj(dov,"4140","Other charges");Object.assign(inv,{tuition:f.tuition,other:f.other,amount:f.total,gl:true});a++}syncBal(s)});return{n,a}}
+function saveFee(){if(!classes.length||!window.fCls)return msg("Add classes first in Classes Setup");if(role!=="Bursar"&&role!=="Admin"){feeDraft={cls:fCls.value,year:Number(fYear.value),term:fTerm.value,tuition:fTuition.value,other:fOther.value};feeSel={cls:feeDraft.cls,year:feeDraft.year,term:feeDraft.term};return bursarOnly("save fees")}if(!canPost())return;let cls=fCls.value,y=Number(fYear.value),t=fTerm.value,tu=money(fTuition.value),ot=money(fOther.value);if(isNaN(tu)||isNaN(ot)||tu<0||ot<0)return msg("Amounts cannot be negative");if(tu+ot<=0)return msg("Enter Tuition Fee amount");feeSel={cls,year:y,term:t};let ex=findFee(cls,y,t),label=cls+" "+y+" "+t;if(ex){let before=fmt(ex.total);Object.assign(ex,{tuition:tu,other:ot,notes:fNotes.value.trim(),total:money(tu+ot),updatedAt:new Date().toISOString()});let b=billClass(ex);feeDraft=null;addAudit("UPDATE FEE",label+" "+before,fmt(ex.total),"Fee structure updated. Billed "+b.n+", adjusted "+b.a);render();msg("Fee updated "+label+" - "+fmt(ex.total)+billMsg(b))}else{let nf={id:"FEE-"+Date.now(),cls,year:y,term:t,tuition:tu,other:ot,notes:fNotes.value.trim(),total:money(tu+ot),createdAt:new Date().toISOString()};fees.push(nf);let b=billClass(nf);feeDraft=null;addAudit("ADD FEE","",label+" "+fmt(tu+ot),"Fee structure saved. Billed "+b.n+" students");render();msg("Fee saved "+label+" - "+fmt(tu+ot)+billMsg(b))}}
+function billMsg(b){return(b.n?". Billed "+b.n+" student"+(b.n>1?"s":""):"")+(b.a?". Adjusted "+b.a+" bill"+(b.a>1?"s":""):"")}
+function deleteFee(id){if(!bursarOnly("delete fees"))return;let f=fees.find(x=>x.id===id);if(!f)return;let label=f.cls+" "+f.year+" "+f.term;if(!confirm("Delete fee for "+label+"? Students already billed keep their bills."))return;fees=fees.filter(x=>x.id!==id);addAudit("DELETE FEE",label+" "+fmt(f.total),"","Fee structure deleted");render();msg("Deleted fee "+label)}
+function setBill(k,v){if(k==="year")billYear=Number(v);else billTerm=v;lsSet("billYear",billYear);lsSet("billTerm",billTerm);feeHint()}
+function feeHint(){let el=document.getElementById("sFeeHint");if(!el||!window.sCls)return;let f=findFee(sCls.value,billYear,billTerm);el.className=f?"green":"red";el.innerText=f?"Will be billed "+fmt(f.total)+" for "+sCls.value+", "+billYear+" "+billTerm:"Set fee for this class first in Fee Structure"}
+function addStudent(){let name=sName.value.trim(),adm=sAdm.value.trim();if(!name)return msg("Enter Full Name");if(!adm)return msg("Enter Admission Number");if(!sGender.value)return msg("Select Gender");if(!classes.length||!window.sCls)return msg("Add classes first in Classes Setup");if(students.some(s=>String(s.adm).toLowerCase()===adm.toLowerCase()))return msg("Adm already exists");let cls=sCls.value,f=findFee(cls,billYear,billTerm);if(!f){feeHint();return msg("Set fee for this class first in Fee Structure")}if(!canPost())return;
+let ph=sPhone.value.replace(/[^0-9]/g,"");if(!/^254[71][0-9]{8}$/.test(ph))return msg("Use country code, e.g. 254712345678");let s={adm,name,gender:sGender.value,cls,phone:ph,invoices:[{id:"INV-"+Date.now(),year:billYear,term:billTerm,tuition:f.tuition,other:f.other,amount:f.total,date:today(),gl:true}],payments:[],createdAt:new Date().toISOString()};let vno=nextVoucher("INV");s.invoices[0].vno=vno;syncBal(s);students.push(s);if(f.tuition>0)gl("1160","4110",f.tuition,"Fees invoiced "+billYear+" "+billTerm+" Tuition Adm "+adm,vno);if(f.other>0)gl("1160","4140",f.other,"Fees invoiced "+billYear+" "+billTerm+" Other charges Adm "+adm,vno);if(adm===genAdm())nextAdm++;stuSel=cls;addAudit("ADD STUDENT","",adm+" "+name+" billed "+fmt(f.total),"Student added and invoiced "+billYear+" "+billTerm);render();msg("Student added "+adm+" - billed "+fmt(f.total))}
+function editStudent(adm){let s=students.find(x=>x.adm===adm);if(!s)return;let n=prompt("Student name",s.name);if(n===null)return;let g=prompt("Gender M/F",s.gender);if(g===null)return;let c=prompt("Class",s.cls);if(c===null)return;let p=prompt("Parent phone",s.phone);if(p===null)return;n=n.trim();g=g.trim().toUpperCase();c=c.trim();p=p.replace(/[^0-9]/g,"");if(!n||!c)return msg("Name and class required");if(g!=="M"&&g!=="F")return msg("Gender must be M or F");if(p.length!==12||p.slice(0,3)!=="254")return msg("Use country code, e.g. 254712345678");s.name=n;s.gender=g;s.cls=c;s.phone=p;lsSet("students",students);render();msg("Student updated")}function waRemind(btn){let adm=btn.nextElementSibling.dataset.adm,s=stu(adm);if(!s)return;if(!s.phone)return msg("No parent phone for "+s.name);let reds=btn.closest("tr").querySelectorAll("td.red"),bal=reds.length?reds[reds.length-1].innerText:"0";let m="Hello, fees reminder for "+s.name+" ("+s.cls+"). Balance: KES "+bal+". Please pay. Thank you.";let p=s.phone.replace(/\D/g,"");if(p.startsWith("0"))p="254"+p.slice(1);window.open("https://wa.me/"+p+"?text="+encodeURIComponent(m),"_blank")}function deleteStudent(adm){let s=stu(adm);if(!s)return;if(!confirm("Delete student "+s.name+" (Adm "+s.adm+")? Their bills and payment history will be removed."))return;if(!canPost())return;let rev=money(s.invoices.filter(i=>i.gl).reduce((a,i)=>a+i.amount,0)-s.payments.filter(p=>p.gl).reduce((a,p)=>a+p.amount,0));if(rev>0){let gi=s.invoices.filter(i=>i.gl),B=gi.reduce((a,i)=>a+i.amount,0),O=gi.reduce((a,i)=>a+Number(i.other||0),0),ro=B?money(rev*O/B):0,rt=money(rev-ro),vno=nextVoucher("REV");if(rt>0)gl("4110","1160",rt,"Fees reversed - student deleted Adm "+s.adm,vno);if(ro>0)gl("4140","1160",ro,"Fees reversed - student deleted Adm "+s.adm,vno)}students=students.filter(x=>x!==s);addAudit("DELETE STUDENT",s.adm+" "+s.name+" balance "+fmt(s.balance),"","Student deleted");render();msg("Deleted "+s.name)}
+function closeModal(){modal.style.display="none";modalCard.innerHTML=""}
+function openPay(adm){let s=stu(adm);if(!s)return;let p=PACK[country];modalCard.innerHTML=`<h3>Record Payment</h3><p><b>${esc(s.name)}</b> - Adm ${esc(s.adm)} - ${esc(s.cls)}<br>Billed ${fmt(billed(s))} | Paid ${fmt(paidOf(s))} | <b class="${s.balance>0?'red':'green'}">Balance ${fmt(s.balance)}</b></p><label>Amount</label><input id="pAmt" type="number" min="1"><label>Method</label><select id="pMethod">${[p.mobile,"Cash","Bank","Cheque"].map(m=>`<option>${esc(m)}</option>`).join("")}</select><label>Date</label><input id="pDate" type="date" value="${today()}"><label>Reference / Receipt No (optional)</label><input id="pRef"><button class="btn" data-adm="${esc(s.adm)}" onclick="savePayment(this.dataset.adm)">Save Payment</button><button class="btn btn2" onclick="closeModal()">Cancel</button>`;modal.style.display="flex";pAmt.focus()}
+function recordPayment(s,pay){let vno=nextVoucher("RCT");s.payments.push({id:"PAY-"+Date.now()+"-"+(++glSeq),...pay,vno,year,gl:true,by:role});syncBal(s);gl(methodAcc(pay.method),"1160",pay.amount,"Fee payment "+pay.method+" Adm "+s.adm+(pay.ref?" Ref "+pay.ref:""),vno);addAudit("PAYMENT "+vno,"",s.adm+" "+fmt(pay.amount)+" "+pay.method+(pay.ref?" "+pay.ref:""),"Fee payment recorded");return vno}
+function savePayment(adm){let s=stu(adm);if(!s)return;let amt=money(pAmt.value);if(!amt||amt<=0)return alert("Enter amount");if(s.balance<=0)return msg("No balance to pay for this student");if(amt>s.balance)return msg("Amount is more than balance of "+fmt(s.balance));if(!pDate.value)return msg("Select date");if(!canPost())return;recordPayment(s,{amount:amt,method:pMethod.value,date:pDate.value,ref:pRef.value.trim()});closeModal();render();msg("Payment saved "+fmt(amt)+". Balance "+fmt(s.balance))}
+function payTable(s,del){let pays=[...s.payments].sort((a,b)=>String(b.date).localeCompare(String(a.date)));return pays.length?`<div class="scroll"><table id="payTable"><tr><th>Date</th><th>Receipt</th><th>Amount</th><th>Method</th><th>Reference</th>${del?"<th></th>":""}</tr>${pays.map(p=>`<tr><td class="nw">${esc(p.date)}</td><td class="nw">${esc(p.vno||"-")}</td><td class="nw">${fmt(p.amount)}</td><td>${esc(p.method)}</td><td>${esc(p.ref||"-")}</td>${del?`<td><button class="mini del" data-adm="${esc(s.adm)}" data-id="${esc(p.id)}" onclick="deletePayment(this.dataset.adm,this.dataset.id)">Delete</button></td>`:""}</tr>`).join("")}</table></div>`:"<p>No payments yet.</p>"}
+function openHistory(adm){let s=stu(adm);if(!s)return;let T=curTeacher();if(T&&s.cls!==T.cls)return;modalCard.innerHTML=`<h3>${esc(s.name)}</h3><p>Adm ${esc(s.adm)} | ${esc(s.cls)} | ${esc(s.gender||"-")} | Parent ${esc(s.phone||"-")}</p><div class="stats"><div class="stat"><small>Billed</small><b>${fmt(billed(s))}</b></div><div class="stat"><small>Paid</small><b class="green">${fmt(paidOf(s))}</b></div><div class="stat"><small>Balance</small><b class="${s.balance>0?'red':'green'}">${fmt(s.balance)}</b></div></div><h4>Bills</h4>${s.invoices.length?`<table><tr><th>Year</th><th>Term</th><th>Amount</th></tr>${s.invoices.map(i=>`<tr><td>${esc(i.year)}</td><td>${esc(i.term)}</td><td>${fmt(i.amount)}</td></tr>`).join("")}</table>`:"<p>No bills.</p>"}<h4>Payment History (${s.payments.length})</h4>${payTable(s,!T)}${T?"":`<button class="btn" data-adm="${esc(s.adm)}" onclick="openPay(this.dataset.adm)">Record Payment</button>`}<button class="btn btn2" onclick="closeModal()">Close</button>`;modal.style.display="flex"}
+function deletePayment(adm,id){let s=stu(adm);if(!s)return;let p=s.payments.find(x=>x.id===id);if(!p)return;if(!confirm("Delete payment of "+fmt(p.amount)+" on "+p.date+"?"))return;if(!canPost())return;s.payments=s.payments.filter(x=>x!==p);syncBal(s);if(p.gl)gl("1160",methodAcc(p.method),p.amount,"Payment reversed Adm "+s.adm+(p.vno?" "+p.vno:"")+(p.ref?" Ref "+p.ref:""),nextVoucher("REV"));addAudit("DELETE PAYMENT",s.adm+" "+fmt(p.amount)+" "+p.method,"","Payment deleted");render();openHistory(adm);msg("Payment deleted. Balance "+fmt(s.balance))}
+function importCSV(input){if(!canEdit()){input.value="";return}let f=input.files[0];if(!f)return;f.text().then(txt=>{let lines=txt.trim().split(/\r?\n/);let count=0;lines.forEach((line,i)=>{let c=line.split(",");if(i===0&&isNaN(c[0].replace(/\D/g,"")))return;if(c.length<2)return;let adm=c[0].trim();if(students.some(s=>s.adm===adm))return;students.push(migrateStudent({adm,name:(c[1]||"").trim(),cls:(c[2]||"").trim(),phone:(c[3]||"").replace(/[^0-9]/g,""),balance:Number(c[4]||0)}));count++});addAudit("IMPORT STUDENTS","",count+" students","CSV import");save();render();msg("Imported "+count+" students")})}
+function sendReceipt(){let s=stu(rAdm.value);let amt=money(rAmt.value);if(!s||!amt||amt<=0)return msg("Select student and amount");if(s.balance<=0)return msg("No balance to pay for this student");if(amt>s.balance)return msg("Amount is more than balance of "+fmt(s.balance));if(!canPost())return;let m=PACK[country].mobile;let vno=recordPayment(s,{amount:amt,method:m,date:today(),ref:""});rSel=s.adm;render();msg("Posted "+fmt(amt)+" - "+vno);let text=schoolName()+" Receipt\nStudent: "+s.name+" Adm "+s.adm+"\nReceipt: "+vno+"\nPaid: "+fmt(amt)+" via "+m+"\nBalance: "+fmt(s.balance)+"\nDate: "+new Date().toLocaleDateString()+(school.bursarName?"\nBursar: "+school.bursarName:"")+"\nThank you.";window.open("https://wa.me/"+s.phone+"?text="+encodeURIComponent(text),"_blank")}
+function setTheme(c){if(!canEdit())return;theme=c;lsSet("theme",c);document.documentElement.style.setProperty("--theme",c);addAudit("COLOUR","",c,"Colour changed");render()}
+function backup(){let data=JSON.stringify({app:"Elimu360",version:2,exportedAt:new Date().toISOString(),schoolId:SID,ledger,audit,budgets,assets,voteHeads,closed,theme,students,admFormat,admPrefix,nextAdm,school,classes,fees,billYear,billTerm,teachers,users,pins:PINS,vseq});let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download="Elimu360-Backup-"+String(schoolName()).replace(/[^A-Za-z0-9]+/g,"-")+"-"+today()+".json";a.click();addAudit("EXPORT BACKUP","",SID,"Backup downloaded");msg("Backup downloaded")}
+function restore(input){if(role!=="Admin"){input.value="";return msg("Director/Admin only")}let f=input.files[0];if(!f)return;f.text().then(txt=>{let d;try{d=JSON.parse(txt)}catch(e){d=null}if(!d||typeof d!=="object"||!(d.school||Array.isArray(d.students)||Array.isArray(d.ledger))){input.value="";return msg("This is not an Elimu360 backup file")}
+let id=(d.school&&d.school.id)||SID||("SCH-"+Date.now()),nm=(d.school&&d.school.name)||schoolName();if(!confirm("Import backup for "+nm+" (School ID "+id+")?\n\nThis replaces that school's data on this device. Other schools are not changed."+(id!==SID?"\n\nThe app will switch to this school.":""))){input.value="";return}
+let px="e360_"+id+"_",keep={pins:LS.getItem(px+"pins"),users:LS.getItem(px+"users")},old=[];for(let i=0;i<LS.length;i++){let k=LS.key(i);if(k.startsWith(px))old.push(k)}old.forEach(k=>LS.removeItem(k));
+let J=(k,v)=>{if(v!==undefined&&v!==null)LS.setItem(px+k,JSON.stringify(v))},R=(k,v)=>{if(v!==undefined&&v!==null&&v!=="")LS.setItem(px+k,String(v))};
+let au=Array.isArray(d.audit)?d.audit:[];au.unshift({date:new Date().toLocaleString(),user:whoAmI(),action:"IMPORT BACKUP","before":"",after:nm,reason:"Backup imported"});
+if(d.school)J("school",Object.assign({},d.school,{id}));J("v4_ledger",d.ledger||[]);J("v4_audit",au);J("v4_budgets",d.budgets||{});J("v4_assets",d.assets||[]);J("v4_vh",d.voteHeads);J("v4_closed",d.closed||{});J("students",d.students||[]);J("classes",d.classes||[]);J("fees",d.fees||[]);J("teachers",d.teachers||[]);J("vseq",d.vseq||{});R("theme",d.theme);R("admFormat",d.admFormat);R("admPrefix",d.admPrefix);R("nextAdm",d.nextAdm);R("billYear",d.billYear);R("billTerm",d.billTerm);
+if(d.pins)J("pins",d.pins);else if(keep.pins)LS.setItem(px+"pins",keep.pins);if(Array.isArray(d.users))J("users",d.users);else if(keep.users)LS.setItem(px+"users",keep.users);
+R("role","Admin");LS.setItem("e360_active",id);sessionStorage.setItem("e360_flash","Backup imported: "+nm);location.reload()})}
+let closeArm=false;
+function closeYear(){if(!canEdit())return;if(role!=="Admin")return msg("Admin only closes year");if(!closeArm){closeArm=true;return msg("Tap Close Year again to lock "+year)}closeArm=false;let t=totals();closed[country+year]=true;ledger.unshift({id:nextVoucher("OB"),date:new Date().toLocaleDateString(),debit:"1120",credit:"3110",amount:Math.max(t.ass-t.liab,0),narration:"Opening balance carried forward",fund:"General",country,year:year+1});addAudit("CLOSE YEAR",String(year),String(year+1),"Year closed, balance carried");year=year+1;save();render();msg("Closed. Opened "+year)}
+function reservedCodes(){return COA().filter(a=>!a.vh).map(a=>a.code)}
+function nextVHCode(){let used=new Set([...reservedCodes(),...voteHeads[country].map(v=>v.code)]),c=Math.ceil((Math.max(5090,...voteHeads[country].map(v=>Number(v.code)||0).filter(n=>n<5900))+1)/10)*10;while(used.has(String(c)))c+=10;return String(c)}
+function vhCheck(name,code,skip){if(!name)return"Enter VoteHead name";if(!/^\d{3,6}$/.test(code))return"Code must be 3-6 digits";if(reservedCodes().includes(code))return"Code "+code+" is used by another account";if(voteHeads[country].some((v,i)=>i!==skip&&v.code===code))return"Code "+code+" is already used";if(voteHeads[country].some((v,i)=>i!==skip&&v.name.toLowerCase()===name.toLowerCase()))return"VoteHead already exists";return""}
+function readNum(v){let n=money(v);return isNaN(n)||n<0?null:n}
+function addVH(){if(!canEdit())return;let name=newVH.value.trim(),code=newVHCode.value.trim(),amt=readNum(newVHAmt.value),pct=readNum(newVHPct.value);let e=vhCheck(name,code,-1);if(e)return msg(e);if(amt===null||pct===null)return msg("Amount and % cannot be negative");if(pct>100)return msg("% cannot be more than 100");voteHeads[country].push({name,code,amount:amt,pct});addAudit("ADD VOTEHEAD",country,name+" "+code+" "+fmt(amt)+" "+pct+"%","Added VoteHead");render();msg("Added "+name)}
+function editVH(i){if(!canEdit())return;let v=voteHeads[country][i];if(!v)return;modalCard.innerHTML=`<h3>Edit VoteHead</h3><label>VoteHead Name</label><input id="eVHName" value="${esc(v.name)}"><label>Code</label><input id="eVHCode" inputmode="numeric" value="${esc(v.code)}"><div class="row"><div><label>Amount</label><input id="eVHAmt" type="number" min="0" value="${v.amount||0}"></div><div><label>%</label><input id="eVHPct" type="number" min="0" max="100" step="0.01" value="${v.pct||0}"></div></div><button class="btn" onclick="saveVH(${i})">Save VoteHead</button><button class="btn btn2" onclick="closeModal()">Cancel</button>`;modal.style.display="flex";eVHName.focus()}
+function saveVH(i){if(!canEdit())return;let v=voteHeads[country][i];if(!v)return;let name=eVHName.value.trim(),code=eVHCode.value.trim(),amt=readNum(eVHAmt.value),pct=readNum(eVHPct.value);let e=vhCheck(name,code,i);if(e)return msg(e);if(amt===null||pct===null)return msg("Amount and % cannot be negative");if(pct>100)return msg("% cannot be more than 100");let before=v.name+" "+v.code+" "+fmt(v.amount)+" "+v.pct+"%";if(code!==v.code)ledger.forEach(x=>{if(!x.country||x.country===country){if(x.debit===v.code)x.debit=code;if(x.credit===v.code)x.credit=code}});if(name!==v.name&&budgets[country+v.name]!=null){budgets[country+name]=budgets[country+v.name];delete budgets[country+v.name]}Object.assign(v,{name,code,amount:amt,pct});closeModal();addAudit("EDIT VOTEHEAD",before,name+" "+code+" "+fmt(amt)+" "+pct+"%","Edited VoteHead");render();msg("Saved "+name)}
+function removeVH(i){if(!canEdit())return;let v=voteHeads[country][i];if(!v)return;if(ledger.some(x=>(!x.country||x.country===country)&&(x.debit===v.code||x.credit===v.code)))return msg("Cannot delete "+v.name+": it has ledger entries");if(!confirm("Delete VoteHead "+v.name+"?"))return;voteHeads[country].splice(i,1);addAudit("REMOVE VOTEHEAD",v.name+" "+v.code,"","Removed VoteHead");render();msg("Deleted "+v.name)}
+function pctFromAmounts(){if(!canEdit())return;let vh=voteHeads[country].sort((a,b)=>a.code-b.code),t=vh.reduce((a,v)=>a+Number(v.amount||0),0);if(!t)return msg("Enter votehead amounts first");vh.forEach(v=>v.pct=money(Number(v.amount||0)/t*100));addAudit("VOTEHEAD %","","% set from amounts","VoteHead percentages updated");render();msg("% set from amounts")}
+function setBudget(k,v){if(!canEdit())return render();budgets[k]=Number(v)||0;save();render()}
+function isTuitionVH(v){return/^tuition/i.test(v.name)}
+function vhWeights(list){let p=list.reduce((a,v)=>a+Number(v.pct||0),0);if(p>0)return list.map(v=>Number(v.pct||0)/p);let a=list.reduce((t,v)=>t+Number(v.amount||0),0);return a>0?list.map(v=>Number(v.amount||0)/a):null}
+function payYear(p){return Number(p.year||String(p.date||"").slice(0,4))}
+function allocation(){let vh=voteHeads[country]||[],by={},un=0;vh.forEach(v=>by[v.code]=0);let tv=vh.find(isTuitionVH),others=vh.filter(v=>v!==tv),wo=vhWeights(others),wa=vhWeights(vh);
+const spread=(amt,list,w)=>{if(!amt)return;if(!w){un+=amt;return}list.forEach((v,i)=>by[v.code]+=amt*w[i])};
+students.forEach(s=>{let B=billed(s);if(B<=0)return;let T=0,O=0;s.invoices.forEach(i=>{if(i.tuition!=null){T+=Number(i.tuition||0);O+=Number(i.other||0)}});
+s.payments.forEach(p=>{if(payYear(p)!==year)return;let a=Number(p.amount||0),t=a*T/B,o=a*O/B,op=a-t-o;if(tv)by[tv.code]+=t;else un+=t;spread(o,others,wo);spread(op,vh,wa)})});
+Object.keys(by).forEach(k=>by[k]=money(by[k]));return{by,un:money(un)}}
+function savePins(){lsSet("pins",JSON.stringify(PINS))}
+function pinTaken(pin,exceptRole){return Object.entries(PINS).some(([k,v])=>k!==exceptRole&&v===pin)||teachers.some(t=>t.pin===pin)||users.some(u=>u.pin===pin)}
+function genPin(){let p;do{p=String(1000+Math.floor(Math.random()*9000))}while(pinTaken(p));return p}
+function changePin(){let r=cpRole.value,o=cpOld.value.trim(),n=cpNew.value.trim(),n2=cpNew2.value.trim();if(r!==role&&role!=="Admin")return msg("You can only change your own PIN");if(!(o===PINS[r]||(role==="Admin"&&o===PINS.Admin)))return msg("Current PIN is wrong");if(!/^\d{4,6}$/.test(n))return msg("New PIN must be 4-6 digits");if(n!==n2)return msg("New PINs do not match");if(pinTaken(n,r))return msg("That PIN is already used by another login");PINS[r]=n;savePins();addAudit("CHANGE PIN","",r,"PIN changed");render();msg(r+" PIN changed")}
+function addUser(){if(role!=="Admin")return msg("Only the Director/Admin can add users");let name=uName.value.trim(),r=uRole.value,pin=uPin.value.trim();if(!name)return msg("Enter Name");if(!["Bursar","Headteacher","Teacher"].includes(r))return msg("Select Role");if(!/^\d{4}$/.test(pin))return msg("PIN must be exactly 4 digits");if(pinTaken(pin))return msg("That PIN is already used by another login");if(r==="Teacher"){if(!window.uCls)return msg("Add classes first in Classes Setup");teachers.push({id:"TCH-"+Date.now(),name,cls:uCls.value,pin})}else users.push({id:"USR-"+Date.now(),name,role:r,pin});addAudit("ADD USER","",r+" - "+name+(r==="Teacher"?" - "+uCls.value:""),"User added");render();msg("User added: "+name+" ("+r+")")}
+function removeUser(id){if(role!=="Admin")return msg("Only the Director/Admin can remove users");let u=users.find(x=>x.id===id),t=teachers.find(x=>x.id===id),x=u||t;if(!x)return;let r=u?u.role:"Teacher";if(!confirm("Remove "+r+" "+x.name+"? They will no longer be able to log in."))return;if(u)users=users.filter(y=>y!==u);else teachers=teachers.filter(y=>y!==t);addAudit("REMOVE USER",r+" - "+x.name,"","User removed");render();msg("Removed "+x.name)}
+const TRIAL_DAYS=30;
+function licenceCode(id){let h1=2166136261,h2=5381;for(const ch of String(id).trim().toUpperCase()+"|ELIMU360"){let c=ch.charCodeAt(0);h1=Math.imul(h1^c,16777619)>>>0;h2=(Math.imul(h2,33)+c)>>>0}let f=h=>(h%1679616).toString(36).toUpperCase().padStart(4,"0");return"E360-"+f(h1)+"-"+f(h2)}
+function licenceOn(){return!!(school&&school.licence&&school.licence.code===licenceCode(school.id))}
+function trialLeft(){let c=Date.parse(school&&school.createdAt)||Date.now();return Math.max(0,TRIAL_DAYS-Math.floor((Date.now()-c)/864e5))}
+function renderTrial(){if(!school||licenceOn()){trialBar.style.display="none";return}let d=trialLeft();trialBar.className=d?"":"over";trialBar.style.display="block";trialBar.innerHTML=`<b>Trial mode</b> - ${d?d+" day"+(d>1?"s":"")+" left":"trial period has ended"}. Director/Admin enters the Licence Activation code in Settings.${role==="Admin"?`<button onclick="tab='Settings';renderTabs();render()">Activate</button>`:""}`}
+function activateLicence(){if(role!=="Admin")return msg("Director/Admin only");let c=licIn.value.trim().toUpperCase().replace(/\s+/g,"");if(!c)return msg("Enter the Licence Activation code");if(c!==licenceCode(school.id))return msg("Code not valid for School ID "+school.id);school.licence={code:c,activatedAt:new Date().toISOString()};school.status="Active";saveSchool();addAudit("ACTIVATE LICENCE","Trial","Activated","Licence activated");render();msg("Licence activated. Thank you!")}
+function directorCard(){let on=licenceOn(),d=trialLeft();return`<div class="card" id="directorCard"><h2>Director / Admin</h2><h3>Licence</h3><p>Status: <b class="${on?'green':d?'':'red'}">${on?"Activated on "+esc(new Date(school.licence.activatedAt).toLocaleDateString()):"Trial mode - "+(d?d+" days left":"trial ended")}</b></p><p>School ID: <b>${esc(school.id)}</b>. Send this School ID to your Elimu360 provider to get your code.</p>${on?"":`<label>Licence Activation Code</label><input id="licIn" placeholder="E360-XXXX-XXXX" autocomplete="off"><button class="btn" onclick="activateLicence()">Activate Licence</button>`}<h3>Backup</h3><button class="btn" onclick="backup()">Export Backup (JSON)</button><label>Import Backup (JSON)</label><input id="restoreIn" type="file" accept=".json,application/json" onchange="restore(this)"><p class="muted">Import replaces this school's data with the data in the file. Export a backup first.</p><h3>Clean Start</h3><p class="muted">Deletes all students, their bills and payments, and saved fees, so the school can start fresh after a demo or training. School setup, classes, voteheads, users and other journal entries are kept.</p><button class="btn" style="background:#b91c1c" onclick="cleanStart()">Clean Start</button></div>`}
+function isFeeEntry(e){return/^(INV|RCT|REV)-/.test(String(e.id))&&/ Adm /.test(" "+String(e.narration||""))}
+function cleanStart(){if(role!=="Admin")return msg("Director/Admin only");let n=ledger.filter(isFeeEntry).length;modalCard.innerHTML=`<h3>Clean Start</h3><p>This deletes <b>${students.length}</b> student(s), their bills and payments, <b>${fees.length}</b> saved fee(s) and <b>${n}</b> fee ledger entr${n===1?"y":"ies"}.</p><p>School setup, classes, voteheads, users and other journal entries are kept. This cannot be undone. Export a backup first if you may need this data.</p><label>Type <b>CLEAN</b> to confirm</label><input id="cleanIn" autocomplete="off"><button class="btn" style="background:#b91c1c" onclick="doCleanStart()">Delete students and fees</button><button class="btn btn2" onclick="closeModal()">Cancel</button>`;modal.style.display="flex";cleanIn.focus()}
+function doCleanStart(){if(role!=="Admin")return msg("Director/Admin only");if(cleanIn.value.trim().toUpperCase()!=="CLEAN")return msg("Type CLEAN to confirm");let ns=students.length,nf=fees.length;ledger=ledger.filter(e=>!isFeeEntry(e));students=[];fees=[];feeDraft=null;rSel="";closeModal();addAudit("CLEAN START",ns+" students, "+nf+" fees","","Demo students and fees deleted");render();msg("Clean Start done. Deleted "+ns+" students and "+nf+" fees")}
+function addAsset(){if(!canEdit())return;if(!aName.value||!aCost.value)return msg("Enter name and cost");assets.push({name:aName.value,cost:Number(aCost.value),rate:Number(aRate.value)});addAudit("ADD ASSET","",aName.value,"Asset added");render();msg("Asset added")}
+const GUIDE={
+Bursar:{t:"Bursar Guide",s:["Classes Setup: add each class and stream, e.g. Grade 10 A.","Fee Structure: pick the class, year and term, enter Tuition and Other Charges, then tap <b>Save Fee</b>. Every student in that class is billed automatically. Director/Admin and Bursar can save fees.","Students: add students. New students are billed from the Fee Structure for the Billing Period.","Receipt or Pay: record each payment. The receipt opens WhatsApp to the parent.","VoteHeads: add, edit or delete voteheads such as Lunch, Transport, Exam or Graduation. Set % so payments are shared correctly.","Journal: post other money in and out. Every entry needs a debit, a credit and a narration.","Budget and Reconciliation: check spending against budget and reconcile bank and mobile money every month.","Settings: tap Export Backup every week and keep the file safe."]},
+Headteacher:{t:"Headteacher Guide",s:["You can view everything but cannot post money or save fees. To save a fee, switch role to Bursar.","Students: check class lists and fee balances. Tap a name to see payment history.","Fee Structure: review the fees the Bursar has saved for each class and term.","Statements and Board Report: print or save PDF for Board meetings.","Audit Check: confirm the books PASS before meetings.","Audit Trail: see who did what, and when."]},
+Teacher:{t:"Teacher Guide",s:["Tap <b>Teacher</b> at the top and enter your 4-digit PIN. Your class opens.","See your class list, each learner's fee balance and payment history.","You cannot change money records. Send parents to the Bursar to pay or ask about fees.","Ask the Director/Admin if you need a new PIN or a different class."]},
+Admin:{t:"Director / Admin Guide",s:["School Setup: enter school name, country, currency, logo initials, Headteacher and Bursar names.","Settings, Licence: send your School ID to your Elimu360 provider and enter the Licence Activation code.","Settings, Users: add a Bursar, Headteacher or Teacher with a 4-digit PIN. Remove users who leave.","Settings, Backup: Export Backup (JSON) regularly. Import Backup restores a school from a file.","Settings, Clean Start: after training or demo, delete demo students and fees to start fresh.","Close the year at year end. Change the main PINs before handing devices to staff."]},
+Parent:{t:"Parent Guide",s:[]}};
+function parentSteps(){let m=PACK[country].mobile;return["Pay fees by "+m+" or bank to the school's account. Use your child's admission number as the reference.","After the Bursar records your payment you get a WhatsApp receipt with the new balance.","Keep every receipt. Ask the Bursar for a fee statement any time.","Fees are billed per term from the school's fee structure."]}
+function guideList(a){return`<ol class="guide">${a.map(x=>`<li>${x}</li>`).join("")}</ol>`}
+function openGuide(){let g=GUIDE[role]||GUIDE.Bursar,pv=role==="Bursar"||role==="Headteacher"||role==="Admin";modalCard.innerHTML=`<h3>${g.t}</h3><p class="muted">Logged in as ${esc(whoAmI())}. This guide is for your role only.</p>${guideList(g.s)}${pv?`<h4>Parent Guide</h4><p class="muted">Parents do not log in. Share this guide with them.</p>${guideList(parentSteps())}<button class="btn btn2" onclick="shareParentGuide()">Share Parent Guide on WhatsApp</button>`:""}<button class="btn" onclick="closeModal()">Close</button>`;modal.style.display="flex"}
+function shareParentGuide(){let t=schoolName()+" - Parent Guide\n"+parentSteps().map((x,i)=>(i+1)+". "+x).join("\n");window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank")}
+const VH_ADVICE={"Tuition":"Teaching and learning materials: textbooks, exercise books, chalk, setting exams.","P.E":"Personal Emoluments: pay for staff employed by the Board (BOM), not TSC teachers.","E.W.C":"Electricity, Water and Conservancy: power, water and cleaning bills.","L.T.T":"Local Travel and Transport: official trips, fuel and fares for school business.","R.M.I":"Repairs, Maintenance and Improvement: fixing buildings, furniture and equipment.","A.C.T":"Activity: games, clubs, music, drama and sports trips.","B & F":"Boarding and Feeding: food and boarding stores in boarding schools.","Medical":"Sick bay, first aid and medicines.","SMASSE":"In-service training for Maths and Science teachers.","M & I":"Medical and Insurance cover for students and school property.","Admin":"Office costs: stationery, postage, phone, internet.","Uniform":"Buying uniforms sold to learners.","Books":"Books issued to learners.","Stationery":"Pens, paper and printing for learners.","Lunch":"Lunch programme food and cooking costs.","Transport":"School bus fuel, driver and bus maintenance.","Development":"Building and projects approved by the Board and parents.","P.T.A":"Parents' Association levies and projects agreed by parents.","Library":"Library books and materials.","Laboratory":"Chemicals, apparatus and lab supplies.","Sports":"Sports kits, equipment and competition fees.","Security":"Guards, gates, lighting and security systems.","Contingency":"Unexpected costs. Spend only with Board approval.","Exam":"Exam papers, printing and national exam costs.","Graduation":"Graduation day costs: hire, gowns, certificates."};
+const COA_ADVICE=[["11","Current assets: cash, bank, "+"mobile money and fees owed by parents. Debit when money comes in, credit when it goes out."],["12","Fixed assets: land, buildings, furniture, computers, vehicles. Record at cost and depreciate yearly."],["21","Current liabilities: suppliers owed, fees paid in advance, staff deductions to remit (PAYE, NSSF, SHIF, Housing Levy)."],["31","Accumulated Fund: the school's net worth carried forward each year."],["41","Income: tuition, boarding, capitation, other charges, donations, PTA. Credit when billed or received."],["5","Expenses and voteheads: debit when you spend, credit the bank or cash account used."]];
+function openVotesCharts(){let kv=voteHeads.Kenya||[],coa=COA().filter(a=>!a.vh),adv=c=>{let x=COA_ADVICE.find(r=>c.startsWith(r[0]));return x?x[1]:""};let groups=[];coa.forEach(a=>{let g=COA_ADVICE.find(r=>a.code.startsWith(r[0]));let k=g?g[0]:"x";let last=groups[groups.length-1];if(!last||last.k!==k)groups.push({k,list:[a]});else last.list.push(a)});
+modalCard.innerHTML=`<h3>📖 Votes &amp; Charts</h3><h4>Kenya Voteheads (${kv.length})</h4><div class="scroll"><table><tr><th>Code</th><th>VoteHead</th><th>Use it for</th></tr>${kv.map(v=>`<tr><td>${esc(v.code)}</td><td><b>${esc(v.name)}</b></td><td>${esc(VH_ADVICE[v.name]||"Use only for the purpose agreed in your fees structure.")}</td></tr>`).join("")}</table></div><p class="muted">Advice: spend each votehead's money only on its purpose. Moving money between voteheads needs Board approval and a minute. Keep capitation and PTA money in their own bank accounts.</p><h4>Chart of Accounts - ${esc(country)}</h4>${groups.map(g=>`<p class="muted" style="margin-bottom:4px"><b>${esc(adv(g.list[0].code))}</b></p><table><tr><th>Code</th><th>Account</th><th>Type</th></tr>${g.list.map(a=>`<tr><td>${esc(a.code)}</td><td>${esc(a.name)}</td><td>${esc(a.type)}</td></tr>`).join("")}</table>`).join("")}<h4>Simple examples</h4><ul class="guide"><li>Parent pays by ${esc(PACK[country].mobile)}: Debit 1150 ${esc(PACK[country].mobile)}, Credit 1160 Debtors - Student Fees.</li><li>Fees billed for a term: Debit 1160 Debtors, Credit 4110 Tuition Fees and 4140 Other Charges.</li><li>Government capitation received: Debit 1130 Bank, Credit 4130 ${esc(PACK[country].gov)}.</li><li>Paying electricity from bank: Debit the E.W.C votehead, Credit 1120 Bank - Main Account.</li></ul><button class="btn" onclick="closeModal()">Close</button>`;modal.style.display="flex"}
+function doRecon(){let adj=Number(bankBal.value)+Number(dit.value)-Number(unc.value);let diff=adj-Number(bookBal.value);out.innerHTML=`<p>Adjusted Bank: ${fmt(adj)}<br>Book Balance: ${fmt(bookBal.value)}<br><b>Difference: ${fmt(diff)} ${diff===0?"RECONCILED":"NOT RECONCILED"}</b></p>`}
+let deferred=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;if(tab==="Install")render()});
+addEventListener("appinstalled",()=>{deferred=null;msg("Elimu360 installed");if(tab==="Install")render()});
+function isStandalone(){return matchMedia("(display-mode: standalone)").matches||navigator.standalone===true}
+function installHelp(){return/iphone|ipad|ipod/i.test(navigator.userAgent)?"On iPhone or iPad: open in Safari, tap Share, then Add to Home Screen.":"In Chrome: tap the menu (three dots) and choose Install app. If you only see Add to Home screen, reload this page while online, wait a few seconds and try again."}
+function doInstall(){if(isStandalone())return msg("Elimu360 is already installed");if(deferred){let d=deferred;d.prompt();d.userChoice.then(c=>{deferred=null;msg(c.outcome==="accepted"?"Installing Elimu360...":"Install cancelled");if(tab==="Install")render()});return}installMsg.innerText=installHelp()}
+if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").then(()=>{if(tab==="Install")render()}).catch(()=>{}));
+renderTabs();render();
+(function(){let f=sessionStorage.getItem("e360_flash");if(f){sessionStorage.removeItem("e360_flash");msg(f)}})();
+</script>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f7ff;color:#111;text-align:center}
-header{background:#0b3d91;color:white;padding:50px 20px}
-header h1{font-size:42px;margin:10px 0}
-header p{font-size:18px}
-.badge{background:#ffcc00;color:#111;padding:8px 16px;border-radius:20px;font-weight:bold;display:inline-block}
-section{padding:35px 20px;max-width:800px;margin:auto;background:white;margin-top:15px;border-radius:15px;box-shadow:0 2px 10px rgba(0,0,0,0.08);text-align:left}
-h2{color:#0b3d91;text-align:center}
-.card{background:#eef3ff;padding:15px;border-radius:10px;margin:10px 0}
-.tag{background:#ff5722;color:white;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:bold}
-.btn{display:block;background:#25D366;color:white;padding:16px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:18px;text-align:center;margin:20px 0}
-footer{background:#111;color:white;padding:20px;font-size:14px}
+#menuBtn,#bottomBar,#navOverlay{display:none}
+@media(min-width:900px){
+body{padding-left:235px}
+nav#tabs{position:fixed;left:0;top:0;bottom:0;width:235px;flex-direction:column;overflow-y:auto;background:var(--theme,#0b3d2e);padding:18px 12px;z-index:1000}
+nav#tabs button{width:100%;text-align:left;background:transparent;color:#fff;border:0;border-radius:9px;padding:12px}
+nav#tabs button.active{background:#fff;color:var(--theme,#0b3d2e)}
+.wrap{max-width:1200px}
+}
+@media(max-width:899px){
+body{padding-bottom:72px}
+nav#tabs{position:fixed;left:0;top:0;bottom:0;width:265px;max-width:84vw;flex-direction:column;overflow-y:auto;background:var(--theme,#0b3d2e);padding:64px 12px 18px;z-index:1002;transform:translateX(-105%);transition:.25s}
+body.navOpen nav#tabs{transform:none;box-shadow:4px 0 24px rgba(0,0,0,.35)}
+nav#tabs button{width:100%;text-align:left;background:transparent;color:#fff;border:0;border-radius:9px;padding:13px}
+nav#tabs button.active{background:#fff;color:var(--theme,#0b3d2e)}
+#menuBtn{display:block;position:fixed;left:12px;top:12px;z-index:1003;width:44px;height:44px;border:0;border-radius:10px;background:var(--theme,#0b3d2e);color:#fff;font-size:22px}
+#navOverlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:1001}
+body.navOpen #navOverlay{display:block}
+#bottomBar{display:flex;position:fixed;left:0;right:0;bottom:0;height:62px;background:#fff;border-top:1px solid #ddd;z-index:1000}
+#bottomBar button{flex:1;border:0;background:#fff;font-size:12px}
+#bottomBar button.active{color:var(--theme,#0b3d2e);font-weight:bold}
+}
 </style>
-</head>
-<body>
-<header>
-<span class="badge">🚀 LAUNCHING SOON</span>
-<h1>Elimu360</h1>
-<p><b>From Kenya to Africa - One Student, One Platform.</b></p>
-<p>Elimu360 is a complete e-learning platform for Kenyan private schools. One place for lessons, exams, homework, and progress - for students, teachers, and parents.</p>
-<a href="https://wa.me/254712211159?text=Hi%20Elimu360!%20I%20want%20my%20private%20school%20to%20join%20the%20waiting%20list." style="background:#25D366;color:white;padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:10px;">Join Waiting List on WhatsApp</a>
-</header>
-<section>
-<h2>What is Elimu360?</h2>
-<p>Elimu360 brings your whole school online. No more scattered WhatsApp groups, lost papers, and confusion.</p>
-<p>Students learn, teachers teach and mark, parents follow up - all in one place, on any phone.</p>
-<div class="card">📚 <b>Lessons & Notes</b> - CBC-aligned notes, videos and revision <span class="tag">COMING SOON</span></div>
-<div class="card">📝 <b>Online Exams & Homework</b> - Auto-marked, instant results <span class="tag">COMING SOON</span></div>
-<div class="card">👩‍🏫 <b>Teacher Dashboard</b> - Upload work, track every student <span class="tag">COMING SOON</span></div>
-<div class="card">👨‍👩‍👧 <b>Parent Portal</b> - See homework, fees, and performance <span class="tag">COMING SOON</span></div>
-</section>
-<section>
-<h2>🏫 Built For Private Schools</h2>
-<p>We are made specially for <b>private schools in Kenya</b> that want to go digital without stress.</p>
-<p>✅ Your school's own dashboard with your name and logo<br>
-✅ CBC-aligned lessons, notes and exams<br>
-✅ Teachers can upload work, mark and track students<br>
-✅ Parents see fees, homework and performance in one place<br>
-✅ Works on phone, even with low internet</p>
-<p><b>Are you a private school owner, director or principal? We want to partner with you first.</b></p>
-</section>
-<section>
-<h2>🚀 Services Coming Soon</h2>
-<p style="text-align:center"><b>Our services are coming soon. We are currently partnering with our first private schools in Kenya.</b></p>
-<p style="text-align:center">Join the waiting list to be the first school on Elimu360 in Africa.</p>
-<a class="btn" href="https://wa.me/254712211159?text=Hi%20Elimu360!%20I%20want%20my%20private%20school%20to%20join.">📲 Join Waiting List - WhatsApp +254712211159</a>
-<p style="text-align:center;font-size:14px;">For Private Schools | For Students | For Parents | For Teachers</p>
-</section>
-<footer>
-Elimu360 © 2026 | From Kenya to Africa<br>
-Eldoret, Kenya | WhatsApp: +254712211159
-</footer>
-</body>
-</html>
+<button id="menuBtn" onclick="document.body.classList.toggle('navOpen')">☰</button>
+<div id="navOverlay" onclick="document.body.classList.remove('navOpen')"></div>
+<div id="bottomBar"></div>
+<script>
+(function(){
+var nav=document.getElementById('tabs'),bar=document.getElementById('bottomBar');
+nav.addEventListener('click',function(){document.body.classList.remove('navOpen')});
+function build(){
+var btns=[].slice.call(nav.querySelectorAll('button'));
+var want=['Students','Fee Structure','Receipt'];
+bar.innerHTML='';
+want.forEach(function(name){
+var b=btns.find(function(x){return x.textContent.indexOf(name)>-1});
+if(!b)return;
+var q=document.createElement('button');
+q.textContent=name=='Fee Structure'?'💰 Fees':b.textContent;
+if(b.classList.contains('active'))q.className='active';
+q.onclick=function(){b.click()};
+bar.appendChild(q);
+});
+var m=document.createElement('button');
+m.textContent='☰ Menu';
+m.onclick=function(){document.body.classList.add('navOpen')};
+bar.appendChild(m);
+}
+new MutationObserver(build).observe(nav,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+build();
+})();
+</script>
+<style>
+nav#tabs{justify-content:flex-start!important}
+nav#tabs button{flex:0 0 auto!important}
+.navCat{color:rgba(255,255,255,.65);font-size:11px;letter-spacing:1.5px;font-weight:bold;padding:16px 12px 6px}
+</style>
+<script>
+(function(){
+var nav=document.getElementById('tabs');
+var cats=[['Students','SCHOOL'],['Fee Structure','FINANCE'],['Statements','REPORTS'],['Audit Check','AUDIT & SYSTEM']];
+function addCats(){
+if(nav.querySelector('.navCat'))return;
+var btns=[].slice.call(nav.querySelectorAll('button'));
+cats.forEach(function(c){
+var b=btns.find(function(x){return x.textContent.indexOf(c[0])>-1});
+if(!b)return;
+var h=document.createElement('div');
+h.className='navCat';
+h.textContent=c[1];
+nav.insertBefore(h,b);
+});
+}
+new MutationObserver(addCats).observe(nav,{childList:true});
+addCats();
+})();
+</script>
+<style>
+nav#tabs{gap:2px!important}
+nav#tabs button{padding:10px 12px!important;margin:0!important;line-height:1.2!important}
+.navCat{cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:14px 12px 6px}
+.navCat{color:#F7C948!important;font-weight:800!important;letter-spacing:1.2px!important}
+@media(max-width:899px){nav#tabs{padding-top:88px!important}}
+</style>
+<script>
+(function(){
+var nav=document.getElementById('tabs');
+function setup(){
+[].slice.call(nav.querySelectorAll('.navCat')).forEach(function(h){
+if(h.dataset.done)return;
+h.dataset.done='1';
+var items=[],n=h.nextElementSibling;
+while(n&&!n.classList.contains('navCat')){items.push(n);n=n.nextElementSibling}
+var closed=h.textContent.indexOf('REPORTS')>-1||h.textContent.indexOf('AUDIT')>-1;
+var arrow=document.createElement('span');
+h.appendChild(arrow);
+function draw(){
+arrow.textContent=closed?'▸':'▾';
+items.forEach(function(b){b.style.display=closed?'none':''});
+}
+h.onclick=function(){closed=!closed;draw()};
+draw();
+});
+}
+new MutationObserver(setup).observe(nav,{childList:true});
+setup();
+})();
+</script>
+<style>
+@media(max-width:899px){
+nav#tabs{width:248px!important;padding-top:28px!important}
+body.navOpen #menuBtn{display:none!important}
+.wrap{padding-top:68px!important}
+nav#tabs button.active,nav#tabs button.on,nav#tabs button.sel{background:#F5B301!important;color:#123B2A!important;font-weight:800!important}
+}
+</style>
+<script>
+(function(){
+var KEY='schoolLogo_v1',NAMEKEY='schoolName_v1';
+function getLogo(){return localStorage.getItem(KEY)||''}
+function schoolName(){
+ var inp=[].slice.call(document.querySelectorAll('input')).filter(function(i){return i.value&&i.placeholder&&i.placeholder.indexOf('School')>-1})[0];
+ if(inp&&inp.value){localStorage.setItem(NAMEKEY,inp.value);return inp.value}
+ var h=[].slice.call(document.querySelectorAll('h1,h2')).filter(function(e){var r=e.getBoundingClientRect();return r.top<220&&e.textContent.trim().length>3&&e.textContent.trim()!='School Setup'})[0];
+ if(h)return h.textContent.trim();
+ return localStorage.getItem(NAMEKEY)||'School';
+}
+function initials(n){return n.split(/\s+/).map(function(w){return w[0]}).join('').slice(0,3).toUpperCase()}
+function applyHeader(){
+ var logo=getLogo(),ini=initials(schoolName());
+ [].slice.call(document.querySelectorAll('div,span')).forEach(function(e){
+  var r=e.getBoundingClientRect();
+  if(r.top<200&&r.width>=34&&r.width<=105&&r.height>=34&&r.height<=105&&!e.closest('nav')){
+   if(logo&&(e.textContent.trim()==ini||e.dataset.logoDone)){
+    if(e.dataset.logoSrc!=logo){e.innerHTML='<img src="'+logo+'" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block">';e.style.overflow='hidden';e.style.padding='0';e.dataset.logoDone='1';e.dataset.logoSrc=logo}
+   }
+  }
+ });
+}
+function applyDrawer(){
+ var nav=document.querySelector('nav#tabs');if(!nav)return;
+ var box=document.getElementById('drawerLogo');
+ if(!box){box=document.createElement('div');box.id='drawerLogo';box.style.cssText='display:flex;align-items:center;gap:10px;padding:4px 14px 16px 14px';nav.insertBefore(box,nav.firstChild)}
+ var logo=getLogo(),name=schoolName();
+ var html=(logo?'<img src="'+logo+'" style="width:46px;height:46px;border-radius:50%;object-fit:cover;background:#fff;flex:none">':'<div style="width:46px;height:46px;border-radius:50%;background:#fff;color:#14532d;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none">'+initials(name)+'</div>')+'<div style="color:#fff;font-weight:800;line-height:1.2">'+name+'</div>';
+ if(box.dataset.html!=html){box.innerHTML=html;box.dataset.html=html}
+}
+function addUpload(){
+ if(document.getElementById('logoUploadBox'))return;
+ var label=[].slice.call(document.querySelectorAll('label,div,span')).filter(function(e){return e.children.length==0&&e.textContent.trim()=='School Name'})[0];
+ if(!label)return;
+ var box=document.createElement('div');box.id='logoUploadBox';
+ box.style.cssText='display:flex;align-items:center;gap:14px;margin:14px 0;padding:12px;border:1px dashed #9db8a6;border-radius:14px;background:#f4faf6';
+ var logo=getLogo();
+ box.innerHTML=(logo?'<img id="logoPrev" src="'+logo+'" style="width:72px;height:72px;border-radius:50%;object-fit:cover;background:#fff;flex:none">':'<div id="logoPrev" style="width:72px;height:72px;border-radius:50%;background:#14532d;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;flex:none">'+initials(schoolName())+'</div>')+'<div><div style="font-weight:800;margin-bottom:6px">School Logo</div><button type="button" id="logoBtn" style="background:#14532d;color:#fff;border:0;padding:10px 16px;border-radius:10px;font-weight:700">Choose Logo</button><div style="font-size:12px;color:#666;margin-top:6px">PNG or JPG, square works best</div></div><input type="file" id="logoFile" accept="image/*" style="display:none">';
+ var parent=label.parentElement;
+ if(parent&&parent.children.length>4)parent.insertBefore(box,label);
+ else if(parent&&parent.parentElement)parent.parentElement.insertBefore(box,parent);
+ else label.parentNode.insertBefore(box,label);
+ document.getElementById('logoBtn').onclick=function(){document.getElementById('logoFile').click()};
+ document.getElementById('logoFile').onchange=function(ev){
+  var f=ev.target.files[0];if(!f)return;
+  var img=new Image();
+  img.onload=function(){
+   var s=Math.min(img.width,img.height),c=document.createElement('canvas');c.width=256;c.height=256;
+   c.getContext('2d').drawImage(img,(img.width-s)/2,(img.height-s)/2,s,s,0,0,256,256);
+   localStorage.setItem(KEY,c.toDataURL('image/png'));
+   var old=document.getElementById('logoUploadBox');if(old)old.remove();
+   applyAll();
+  };
+  img.src=URL.createObjectURL(f);
+ };
+}
+function applyAll(){applyHeader();applyDrawer();addUpload()}
+setInterval(applyAll,700);applyAll();
+})();
+</script>
+</style>
+<script>
+setInterval(function(){
+var logo='',keys=[];
+for(var i=0;i<localStorage.length;i++){
+var k=localStorage.key(i),v=localStorage.getItem(k)||'';
+if(v.indexOf('data:image')===0){logo=v;keys.push(k)}
+}
+if(logo){
+document.querySelectorAll('div,span,button,p').forEach(function(e){
+var r=e.getBoundingClientRect();
+if(e.textContent.trim()==='TS'&&r.top<300&&r.left<130&&r.width>25&&r.width<110&&r.height>25&&r.height<110){
+e.innerHTML='<img src="'+logo+'" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block">';
+e.style.padding='0';e.style.overflow='hidden';
+}
+});
+}
+document.querySelectorAll('button,label').forEach(function(b){
+if(logo&&b.textContent.trim()==='Choose Logo'&&!document.getElementById('removeLogoBtn')){
+var r=document.createElement('button');
+r.id='removeLogoBtn';r.textContent='Remove Logo';
+r.style.cssText='margin-left:8px;padding:10px 14px;border:1px solid #c62828;color:#c62828;background:#fff;border-radius:8px;font-weight:700';
+r.onclick=function(){keys.forEach(function(k){localStorage.removeItem(k)});location.reload()};
+b.parentNode.insertBefore(r,b.nextSibling);
+}
+});
+},600);
+</script>
+</body></html>
+<style>
+#toast,.toast{
+  bottom:90px !important;
+  z-index:99999 !important;
+}
+</style>
+<script>
+window.stmtSel="Trial Balance";
+window.showStmt=function(n){window.stmtSel=n;fixStatements()};
+function fixStatements(){
+ var app=document.getElementById("app");
+ if(!app||!app.innerHTML.includes("Financial Statements -"))return;
+ if(app.dataset.fixed===window.stmtSel+year)return;
+ var p=PACK[country],t=totals(),coa=COA(),sel=window.stmtSel;
+ var rows=function(type,sign){return coa.filter(a=>a.type===type&&bal(a.code)).map(a=>"<tr><td>"+a.code+" - "+esc(a.name)+"</td><td>"+fmt(sign*bal(a.code))+"</td></tr>").join("")||"<tr><td>No entries yet</td><td></td></tr>"};
+ var cash=["1110","1120","1130","1140","1150"],close=cash.reduce((s,c)=>s+bal(c),0),inn=0,out=0;
+ entries().forEach(e=>{if(cash.includes(e.debit)&&!cash.includes(e.credit))inn+=e.amount;if(cash.includes(e.credit)&&!cash.includes(e.debit))out+=e.amount});
+ var d=0,c=0;coa.forEach(a=>{var b=bal(a.code);b>0?d+=b:c+=-b});
+ var head=function(x){return "<h2>"+esc(schoolName())+"</h2><h3>"+x+"</h3><p>Year "+year+" | Currency: "+p.cur+"</p>"};
+ var body="";
+ if(sel==="Performance")body=head("Statement of Financial Performance")+"<h4>Income</h4><table>"+rows("Income",-1)+"<tr><td><b>Total Income</b></td><td><b>"+fmt(t.inc)+"</b></td></tr></table><h4>Expenses</h4><table>"+rows("Expense",1)+"<tr><td><b>Total Expenses</b></td><td><b>"+fmt(t.exp)+"</b></td></tr></table><p><b>Surplus: "+fmt(t.surplus)+"</b></p>";
+ if(sel==="Position")body=head("Statement of Financial Position")+"<h4>Assets</h4><table>"+rows("Asset",1)+"<tr><td><b>Total Assets</b></td><td><b>"+fmt(t.ass)+"</b></td></tr></table><h4>Liabilities</h4><table>"+rows("Liability",-1)+"<tr><td><b>Total Liabilities</b></td><td><b>"+fmt(t.liab)+"</b></td></tr></table><p><b>Net Assets: "+fmt(t.ass-t.liab)+"</b></p>";
+ if(sel==="Cash Flow")body=head("Cash Flow Statement")+"<table><tr><td>Opening Cash and Bank</td><td>"+fmt(close-inn+out)+"</td></tr><tr><td>Add: Cash Received</td><td>"+fmt(inn)+"</td></tr><tr><td>Less: Cash Paid</td><td>("+fmt(out)+")</td></tr><tr><td><b>Closing Cash and Bank</b></td><td><b>"+fmt(close)+"</b></td></tr></table>";
+ if(sel==="Net Assets")body=head("Statement of Changes in Net Assets")+"<table><tr><td>Opening Net Assets</td><td>"+fmt(t.ass-t.liab-t.surplus)+"</td></tr><tr><td>Add: Surplus</td><td>"+fmt(t.surplus)+"</td></tr><tr><td><b>Closing Net Assets</b></td><td><b>"+fmt(t.ass-t.liab)+"</b></td></tr></table>";
+ if(sel==="Budget")body=head("Budget vs Actual")+"<table><tr><th>VoteHead</th><th>Budget</th><th>Spent</th><th>Balance</th></tr>"+voteHeads[country].map(v=>{var b=budgets[country+v.name]||0,a=Math.abs(bal(v.code));return "<tr><td>"+esc(v.name)+"</td><td>"+fmt(b)+"</td><td>"+fmt(a)+"</td><td>"+fmt(b-a)+"</td></tr>"}).join("")+"</table>";
+ if(sel==="Notes")body=head("Notes to the Financial Statements")+"<p>1. Basis: "+(schoolType==="Public"?"IPSAS":"IFRS")+" Accrual.</p><p>2. Currency: "+p.cur+".</p><p>3. Depreciation: Straight Line.</p><p>4. Fees are recognised when billed.</p><p>5. Closing Cash and Bank: <b>"+fmt(close)+"</b>.</p>";
+ if(sel==="Trial Balance")body=head("Trial Balance")+"<table><tr><th>Code</th><th>Account</th><th>Debit</th><th>Credit</th></tr>"+coa.filter(a=>bal(a.code)).map(a=>{var b=bal(a.code);return "<tr><td>"+a.code+"</td><td>"+esc(a.name)+"</td><td>"+(b>0?fmt(b):"")+"</td><td>"+(b<0?fmt(-b):"")+"</td></tr>"}).join("")+"<tr><td colspan='2'><b>TOTAL</b></td><td><b>"+fmt(d)+"</b></td><td><b>"+fmt(c)+"</b></td></tr></table><p><b>"+(d===c?"BALANCED":"NOT BALANCED")+"</b></p>";
+ var names=["Performance","Position","Cash Flow","Net Assets","Budget","Notes","Trial Balance"];
+ app.dataset.fixed=sel+year;
+ app.innerHTML="<div class='card'><h2>Financial Statements - "+year+"</h2><p>Tap one statement. Printing prints only that one.</p>"+names.map(n=>"<button class='btn "+(sel===n?"":"btn2")+"' onclick=\"showStmt('"+n+"')\">"+n+"</button>").join("")+"</div><div class='card'>"+body+"<p style='margin-top:30px'>Bursar: <b>"+esc(school.bursarName||"________________")+"</b><br><br>Headteacher: <b>"+esc(school.headteacherName||"________________")+"</b></p><button class='btn' onclick='window.print()'>Print / Save PDF - "+sel+" Only</button></div>";
+}
+new MutationObserver(function(){setTimeout(fixStatements,50)}).observe(document.getElementById("app"),{childList:true});
+</script>
+<script>
+document.addEventListener("click",function(e){
+ var b=e.target.closest("button");
+ if(!b||!b.textContent.includes("Print / Save PDF"))return;
+ e.preventDefault();e.stopPropagation();
+ var cards=document.querySelectorAll("#app .card");
+ var card=cards[cards.length-1].cloneNode(true);
+ card.querySelectorAll("button").forEach(x=>x.remove());
+ var html="<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>"+window.stmtSel+"</title><style>body{font-family:Arial;padding:20px;color:#111}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border:1px solid #999;padding:8px;text-align:left}h2,h3{text-align:center}@media print{button{display:none}}</style></head><body>"+card.innerHTML+"<button onclick='window.print()' style='width:100%;padding:14px;font-size:16px'>Print / Save PDF</button><script>setTimeout(function(){window.print()},600)<\/script></body></html>";
+ var url=URL.createObjectURL(new Blob([html],{type:"text/html"}));
+ var w=window.open(url,"_blank");
+ if(!w)location.href=url;
+},true);
+</script>
+<style>
+<style>
+@media(max-width:899px){#menuBtn{display:none!important}}
+</style>
+</style>
+<script>
+(function(){
+function num(s){return Number(String(s).replace(/[^0-9.-]/g,''))||0}
+function fmt(n){return n.toLocaleString('en-KE')}
+function fix(){
+document.querySelectorAll('#app .card').forEach(function(card){
+if(card.textContent.indexOf('Budget vs Actual')<0)return;
+var t=card.querySelector('table');if(!t||t.dataset.tot)return;
+var rows=[].slice.call(t.querySelectorAll('tr'));if(rows.length<2)return;
+if(rows[0].children.length===4){var th=document.createElement('th');th.textContent='% Used';rows[0].appendChild(th)}
+var tb=0,ts=0;
+rows.slice(1).forEach(function(r){
+if(r.children.length<4)return;
+var b=num(r.children[1].textContent),s=num(r.children[2].textContent);
+tb+=b;ts+=s;
+var td=document.createElement('td');
+td.textContent=(b?Math.round(s/b*100):0)+'%';
+if(s>b)td.style.color='red';
+r.appendChild(td);
+});
+var tr=document.createElement('tr');
+tr.style.fontWeight='bold';tr.style.background='#f0f7f4';
+tr.innerHTML='<td>TOTAL</td><td>'+fmt(tb)+'</td><td>'+fmt(ts)+'</td><td>'+fmt(tb-ts)+'</td><td>'+(tb?Math.round(ts/tb*100):0)+'%</td>';
+t.appendChild(tr);t.dataset.tot='1';
+});
+}
+setInterval(fix,600);fix();
+var lastY=0;
+addEventListener('scroll',function(){
+var b=document.getElementById('menuBtn');if(!b)return;
+var y=window.scrollY;
+b.style.display=(y>140&&y>lastY)?'none':'';
+lastY=y;
+},{passive:true});
+})();
+</script>
